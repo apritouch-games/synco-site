@@ -87,7 +87,7 @@ const games = [
   "logo": "images/games/dice-block-puzzle/logo.jpg",
   "icon": "images/games/dice-block-puzzle/icon_512.jpg",
   "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.apritouch.diceblockpuzzle",
-  "appStoreUrl": "#",
+  "appStoreUrl": "https://apps.apple.com/us/app/dice-block-puzzle/id6822475798",
   "pageUrl": "games/dice-block-puzzle.html",
   "status": "new",
   "i18n": {
