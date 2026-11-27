@@ -60,7 +60,7 @@ const games = [
     logo: "images/games/citatner/logo.png",
     icon: "images/games/citatner/logo.png",
     googlePlayUrl: "https://play.google.com/store/apps/details?id=com.apritouch.citatner",
-    appStoreUrl: "#",
+    appStoreUrl: "https://apps.apple.com/us/app/citatner-quotes-and-puzzles/id6813960660",
     pageUrl: "games/citatner.html",
     status: "new",
     i18n: {
