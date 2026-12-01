@@ -21,13 +21,13 @@
   <link rel="alternate" hreflang="x-default" href="https://apritouch.com/?lang=en">
   <meta name="robots" content="index,follow">
   <link rel="stylesheet" href="css/main.css?v=20261022-footer1">
-  <link rel="stylesheet" href="css/word-solitaire-promo.css?v=20261201-2">
+  <link rel="stylesheet" href="css/word-solitaire-promo.css?v=20261201-signup1">
   <link rel="stylesheet" href="css/word-solitaire-page.css?v=20261201-page1">
-  <script src="js/site-config.js?v=20261022-footer1" defer></script>
-  <script src="js/i18n.js?v=20261201-page1" defer></script>
+  <script src="js/site-config.js?v=20261201-signup1" defer></script>
+  <script src="js/i18n.js?v=20261201-signup1" defer></script>
   <script src="js/games-data.js?v=20261201-page1" defer></script>
   <script src="js/app.js?v=20261022-footer1" defer></script>
-  <script src="js/word-solitaire-promo.js?v=20261201-page1" defer></script>
+  <script src="js/word-solitaire-promo.js?v=20261201-signup1" defer></script>
 </head>
 
 <body data-base="" data-page="index" data-canonical-path="/">
@@ -124,18 +124,18 @@
                     <p class="ws-promo__thanks" id="ws-interest-confirmation" data-ws-confirmation role="status" hidden data-i18n="wordSolitaire.thanks">Thank you! Your opinion matters to us.</p>
                   </div>
                   <span class="ws-promo__or" data-i18n="wordSolitaire.or">or</span>
-                  <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game is released?" data-i18n-attr="aria-label:wordSolitaire.emailTitle" aria-describedby="ws-signup-unavailable">
+                  <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game is released?" data-i18n-attr="aria-label:wordSolitaire.emailTitle" aria-describedby="ws-signup-notice">
                     <label class="ws-visually-hidden" for="word-solitaire-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
                     <div class="ws-signup__row">
                       <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-                      <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error ws-signup-unavailable" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
+                      <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error ws-signup-notice" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
                       <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
                     </div>
                     <p class="ws-signup__error" id="ws-email-error" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
                     <label class="ws-signup__consent"><input id="word-solitaire-consent" type="checkbox" required aria-describedby="ws-consent-error"><span data-i18n="wordSolitaire.consent">I agree to receive an email notification when this game is released.</span></label>
                     <p class="ws-signup__error" id="ws-consent-error" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
-                    <p class="ws-signup__notice" id="ws-signup-unavailable" data-i18n="wordSolitaire.unavailable">Email notifications are not available yet. Addresses are not saved.</p>
-                    <p class="ws-signup__status" data-ws-signup-status role="status" hidden data-i18n="wordSolitaire.submitUnavailable">Notifications aren't available yet. Your address has not been sent or saved.</p>
+                    <p class="ws-signup__notice" id="ws-signup-notice" data-i18n="wordSolitaire.emailNotice">We'll email you when the game is released.</p>
+                    <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="wordSolitaire.emailSuccess">Saved! We'll email you when the game is released.</p>
                   </form>
                 </div>
               </div>

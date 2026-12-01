@@ -1,9 +1,68 @@
 (function () {
   "use strict";
 
+  const signupIdentities = new Map();
+  const guidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+
+  function createGuid() {
+    if (window.crypto.randomUUID) return window.crypto.randomUUID();
+    const bytes = window.crypto.getRandomValues(new Uint8Array(16));
+    bytes[6] = (bytes[6] & 15) | 64;
+    bytes[8] = (bytes[8] & 63) | 128;
+    const hex = Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+    return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+  }
+
+  async function signupIdentity(email, gameId) {
+    // The API identifies registrations by device, not username. Reuse an ID
+    // only for the same address; otherwise an old device can falsely confirm
+    // a different address. Persist a digest and random IDs, never the email.
+    const normalized = email.trim().toLowerCase();
+    const digest = await window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(normalized));
+    const hash = Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
+    const key = `apritouch.wordSolitaire.signup.v1.${gameId}.${hash}`;
+    if (signupIdentities.has(key)) return signupIdentities.get(key);
+    let identity;
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(key));
+      if (guidPattern.test(saved?.deviceId) && guidPattern.test(saved?.playerId)) identity = saved;
+    } catch (_) { /* A retry in this page still reuses its in-memory identity. */ }
+    if (!identity) identity = { deviceId: createGuid(), playerId: createGuid() };
+    signupIdentities.set(key, identity);
+    try { window.localStorage.setItem(key, JSON.stringify(identity)); } catch (_) { /* Storage can be unavailable in private browsing. */ }
+    return identity;
+  }
+
   async function submitReleaseNotification({ email, consent }) {
-    // Backend integration point. Until connected, neither value is sent or saved.
-    return { status: "not_connected" };
+    const config = window.ApriTouchConfig?.wordSolitaireSignup;
+    if (!consent || !email || !config?.url || !config?.gameId) throw new Error("Signup unavailable");
+    const identity = await signupIdentity(email, config.gameId);
+    const endpoint = new URL(config.url);
+    endpoint.searchParams.set("hintsCount", "0");
+    const controller = new AbortController();
+    const timeout = window.setTimeout(() => controller.abort(), 20000);
+    try {
+      const response = await window.fetch(endpoint.toString(), {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Game: config.gameId },
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        signal: controller.signal,
+        body: JSON.stringify({
+          playerId: identity.playerId,
+          gameId: config.gameId,
+          deviceUniqueIdentifier: identity.deviceId,
+          username: email.trim(),
+          birthDayRange: "18-65"
+        })
+      });
+      if (!response.ok) throw new Error("Signup request failed");
+      const result = await response.json();
+      if (result?.success !== true) throw new Error("Signup not confirmed");
+      return { success: true, newRegistration: result.gameExist === false };
+    } finally {
+      window.clearTimeout(timeout);
+    }
   }
 
   function setupPromo() {
@@ -89,7 +148,6 @@
           language: window.ApriTouchI18n?.getLanguage() || "en",
           surface
         };
-        if (name === "word_solitaire_email_submit") metadata.status = "not_connected";
         window.gtag("event", name, metadata);
       } catch (_) {
         // Analytics availability must not prevent interaction with the banner.
@@ -340,6 +398,7 @@
       let started = false;
       let submitted = false;
       let pending = false;
+      let saved = false;
       const submit = form.querySelector('[type="submit"]');
       form.noValidate = true;
       if (submit) submit.disabled = false;
@@ -359,6 +418,22 @@
       function hideSignupStatus() {
         if (signupStatus) signupStatus.hidden = true;
       }
+      function renderSignupState(state) {
+        form.dataset.state = state;
+        form.setAttribute("aria-busy", String(state === "saving"));
+        const locked = state === "saving" || state === "success";
+        email.disabled = locked;
+        consent.disabled = locked;
+        if (submit) {
+          submit.disabled = locked;
+          setTranslatedLabel(submit, state === "saving" ? "wordSolitaire.emailSaving" : state === "success" ? "wordSolitaire.emailSaved" : "wordSolitaire.subscribe");
+        }
+        if (signupStatus) {
+          signupStatus.dataset.state = state === "saving" ? "pending" : state;
+          setTranslatedLabel(signupStatus, state === "saving" ? "wordSolitaire.emailSaving" : state === "success" ? "wordSolitaire.emailSuccess" : "wordSolitaire.emailFailed");
+          signupStatus.hidden = false;
+        }
+      }
       email.addEventListener("blur", () => { touched = true; validateEmail(); });
       email.addEventListener("input", () => {
         hideSignupStatus();
@@ -375,7 +450,7 @@
       });
       form.addEventListener("submit", async (event) => {
         event.preventDefault();
-        if (pending) return;
+        if (pending || saved) return;
         hideSignupStatus();
         touched = true;
         consentTouched = true;
@@ -386,19 +461,25 @@
           return;
         }
         pending = true;
-        if (submit) submit.disabled = true;
+        const address = email.value.trim();
+        renderSignupState("saving");
         if (!submitted) {
           submitted = true;
           track("word_solitaire_email_submit");
         }
         try {
-          // Do not emit email_subscribed or show success until a future backend
-          // explicitly confirms that the release notification address was saved.
-          const result = await submitReleaseNotification({ email: email.value.trim(), consent: consent.checked });
-          if (result.status === "not_connected" && signupStatus) signupStatus.hidden = false;
+          const result = await submitReleaseNotification({ email: address, consent: consent.checked });
+          saved = result.success === true;
+          renderSignupState("success");
+          // Retrying an address already registered on this browser must not
+          // count as another new subscription. No address or IDs enter GA.
+          if (result.newRegistration) track("word_solitaire_email_subscribed");
+        } catch (_) {
+          // Do not display API messages: they can contain submitted identifiers.
+          // A timeout can happen after a save; the same IDs make retry safe.
+          renderSignupState("error");
         } finally {
           pending = false;
-          if (submit) submit.disabled = false;
         }
       });
     }
