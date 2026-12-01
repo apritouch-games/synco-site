@@ -106,6 +106,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/dice-block-puzzle.html?lang=en" />
   </url>
   <url>
+    <loc>https://apritouch.com/games/word-solitaire.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/word-solitaire.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/word-solitaire.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+  </url>
+  <url>
+    <loc>https://apritouch.com/games/word-solitaire.html?lang=hy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/word-solitaire.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/word-solitaire.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+  </url>
+  <url>
+    <loc>https://apritouch.com/games/word-solitaire.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/word-solitaire.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/word-solitaire.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/word-solitaire.html?lang=en" />
+  </url>
+  <url>
     <loc>https://apritouch.com/support.html?lang=en</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/support.html?lang=en" />
     <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/support.html?lang=hy" />

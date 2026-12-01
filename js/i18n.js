@@ -1379,6 +1379,243 @@
     downloadLead: "Citatner-ը հասանելի է Google Play-ում։ Գուշակեք բառերը և բացահայտեք թաքնված ցիտատները։"
   });
 
+  translations.en.wordSolitaire = {
+    eyebrow: "Game in development",
+    question: "Would you like us to release this game?",
+    subtitle: "Your feedback will help us decide.",
+    interest: "I'm interested",
+    interested: "Interest noted",
+    watch: "Watch the video",
+    thanks: "Thank you! Your opinion matters to us.",
+    emailTitle: "Want to hear when the game is released?",
+    emailLabel: "Email address",
+    emailPlaceholder: "Email address",
+    subscribe: "Notify me",
+    consent: "I agree to receive an email notification when this game is released.",
+    unavailable: "Email notifications are not available yet. Addresses are not saved.",
+    submitUnavailable: "Notifications aren't available yet. Your address has not been sent or saved.",
+    consentRequired: "Please agree to receive a release notification.",
+    or: "or",
+    galleryTitle: "Take a closer look",
+    galleryHint: "Explore the images or watch the video.",
+    galleryLabel: "Բառային պասյանս — images and video",
+    galleryPrevious: "Previous image",
+    galleryNext: "Next image",
+    imageLabel: "Բառային պասյանս — preview image",
+    imageTitle: "Բառային պասյանս — preview",
+    closeImage: "Close image",
+    image01: "Բառային պասյանս — preview 1",
+    image02: "Բառային պասյանս — preview 2",
+    image03: "Բառային պասյանս — preview 3",
+    image04: "Բառային պասյանս — preview 4",
+    image05: "Բառային պասյանս — preview 5",
+    image06: "Բառային պասյանս — preview 6",
+    image07: "Բառային պասյանս — preview 7",
+    image08: "Բառային պասյանս — preview 8",
+    invalidEmail: "Enter a valid email address.",
+    videoTitle: "Բառային պասյանս — preview",
+    closeVideo: "Close video",
+    videoError: "The video could not be loaded. Please try again later.",
+    videoFallback: "Your browser does not support this video.",
+    videoLanguage: "Video in Armenian",
+    artworkLabel: "Բառային պասյանս — Armenian word solitaire"
+  };
+
+  translations.hy.wordSolitaire = {
+    eyebrow: "Խաղը մշակման փուլում է",
+    question: "Ուզո՞ւմ ես, որ այս խաղը թողարկվի։",
+    subtitle: "Քո կարծիքը կօգնի մեզ որոշել։",
+    interest: "Հետաքրքրված եմ",
+    interested: "Քո կարծիքը գրանցված է",
+    watch: "Դիտել տեսանյութը",
+    thanks: "Շնորհակալություն։ Քո կարծիքը կարևոր է մեզ համար։",
+    emailTitle: "Ցանկանո՞ւմ ես տեղեկանալ խաղի թողարկման մասին։",
+    emailLabel: "Էլեկտրոնային փոստ",
+    emailPlaceholder: "Էլեկտրոնային փոստ",
+    subscribe: "Տեղեկացրո՛ւ ինձ",
+    consent: "Համաձայն եմ էլեկտրոնային փոստով ծանուցում ստանալ այս խաղի թողարկման մասին։",
+    unavailable: "Էլ․ փոստով ծանուցումները դեռ հասանելի չեն։ Հասցեները չեն պահպանվում։",
+    submitUnavailable: "Ծանուցումները դեռ հասանելի չեն։ Քո հասցեն չի ուղարկվել կամ պահպանվել։",
+    consentRequired: "Խնդրում ենք համաձայնություն տալ խաղի թողարկման մասին ծանուցում ստանալու համար։",
+    or: "կամ",
+    galleryTitle: "Ծանոթացիր խաղին",
+    galleryHint: "Դիտիր պատկերները կամ տեսանյութը։",
+    galleryLabel: "Բառային պասյանս — պատկերներ և տեսանյութ",
+    galleryPrevious: "Նախորդ պատկերը",
+    galleryNext: "Հաջորդ պատկերը",
+    imageLabel: "Բառային պասյանս — նախադիտման պատկեր",
+    imageTitle: "Բառային պասյանս — նախադիտում",
+    closeImage: "Փակել պատկերը",
+    image01: "Բառային պասյանս — նախադիտում 1",
+    image02: "Բառային պասյանս — նախադիտում 2",
+    image03: "Բառային պասյանս — նախադիտում 3",
+    image04: "Բառային պասյանս — նախադիտում 4",
+    image05: "Բառային պասյանս — նախադիտում 5",
+    image06: "Բառային պասյանս — նախադիտում 6",
+    image07: "Բառային պասյանս — նախադիտում 7",
+    image08: "Բառային պասյանս — նախադիտում 8",
+    invalidEmail: "Մուտքագրիր էլեկտրոնային փոստի վավեր հասցե։",
+    videoTitle: "Բառային պասյանս — նախադիտում",
+    closeVideo: "Փակել տեսանյութը",
+    videoError: "Չհաջողվեց բեռնել տեսանյութը։ Փորձիր ավելի ուշ։",
+    videoFallback: "Քո դիտարկիչը չի աջակցում այս տեսանյութի նվագարկմանը։",
+    videoLanguage: "Տեսանյութը հայերեն է",
+    artworkLabel: "Բառային պասյանս — հայերեն բառախաղ"
+  };
+
+  translations.ru.wordSolitaire = {
+    eyebrow: "Игра в разработке",
+    question: "Хочешь, чтобы эта игра вышла?",
+    subtitle: "Твоё мнение поможет нам решить.",
+    interest: "Мне интересно",
+    interested: "Интерес отмечен",
+    watch: "Смотреть видео",
+    thanks: "Спасибо! Твоё мнение важно для нас.",
+    emailTitle: "Хочешь узнать о выходе игры?",
+    emailLabel: "Электронная почта",
+    emailPlaceholder: "Электронная почта",
+    subscribe: "Сообщите мне",
+    consent: "Я согласен получать уведомление о выходе этой игры по электронной почте.",
+    unavailable: "Уведомления по электронной почте пока недоступны. Адреса не сохраняются.",
+    submitUnavailable: "Уведомления пока недоступны. Твой адрес не был отправлен или сохранён.",
+    consentRequired: "Подтверди согласие на уведомление о выходе игры.",
+    or: "или",
+    galleryTitle: "Познакомься с игрой",
+    galleryHint: "Рассмотри изображения или посмотри видео.",
+    galleryLabel: "Բառային պասյանս — изображения и видео",
+    galleryPrevious: "Предыдущее изображение",
+    galleryNext: "Следующее изображение",
+    imageLabel: "Բառային պասյանս — изображение игры",
+    imageTitle: "Բառային պասյանս — превью",
+    closeImage: "Закрыть изображение",
+    image01: "Բառային պասյանս — изображение 1",
+    image02: "Բառային պասյանս — изображение 2",
+    image03: "Բառային պասյանս — изображение 3",
+    image04: "Բառային պասյանս — изображение 4",
+    image05: "Բառային պասյանս — изображение 5",
+    image06: "Բառային պասյանս — изображение 6",
+    image07: "Բառային պասյանս — изображение 7",
+    image08: "Բառային պասյանս — изображение 8",
+    invalidEmail: "Введи корректный адрес электронной почты.",
+    videoTitle: "Բառային պասյանս — превью",
+    closeVideo: "Закрыть видео",
+    videoError: "Не удалось загрузить видео. Попробуй позже.",
+    videoFallback: "Твой браузер не поддерживает воспроизведение этого видео.",
+    videoLanguage: "Видео на армянском",
+    artworkLabel: "Բառային պասյանս — армянский словесный пасьянс"
+  };
+
+  Object.assign(translations.en.wordSolitaire, {
+    notInterested: "I'm not interested",
+    notInterestedRecorded: "Your feedback is noted",
+    voteRecorded: "Your feedback is noted",
+    sharedVoteNote: "Your feedback counts once in this browser."
+  });
+  Object.assign(translations.hy.wordSolitaire, {
+    notInterested: "Ինձ չի հետաքրքրում",
+    notInterestedRecorded: "Քո կարծիքը գրանցված է",
+    voteRecorded: "Քո կարծիքը գրանցված է",
+    sharedVoteNote: "Այս դիտարկիչում քո կարծիքը հաշվառվում է մեկ անգամ։"
+  });
+  Object.assign(translations.ru.wordSolitaire, {
+    notInterested: "Мне неинтересно",
+    notInterestedRecorded: "Твоё мнение учтено",
+    voteRecorded: "Твоё мнение учтено",
+    sharedVoteNote: "В этом браузере твой голос учитывается один раз."
+  });
+
+  translations.en.wordSolitairePage = {
+    title: "Word Solitaire",
+    eyebrow: "Game concept",
+    tagline: "Find the meaning. Connect the cards.",
+    intro: "A word solitaire concept where you find links between words, reveal hidden cards and bring related cards together. Explore the idea and help us decide whether to make it.",
+    audience: "Designed in Armenian for an Armenian-speaking audience.",
+    videoTitle: "See the idea in action",
+    videoLead: "Watch the Armenian preview to explore the proposed gameplay.",
+    mechanicsTitle: "How the game would work",
+    mechanicsLead: "Follow the meaning of the words and make each move count.",
+    step1Title: "Find connections",
+    step1Text: "Look for words that share a meaning or belong to the same category, then bring their cards together.",
+    step2Title: "Reveal hidden cards",
+    step2Text: "Uncover hidden cards to discover more words and new connections.",
+    step3Title: "Complete the categories",
+    step3Text: "Group the related cards and complete the categories before you run out of moves.",
+    galleryTitle: "Explore the concept",
+    galleryLead: "Take a closer look at the Armenian words, cards and categories.",
+    feedbackEyebrow: "Help shape the decision",
+    backToGames: "Back to our games",
+    closingTitle: "Would you like to play?",
+    closingText: "This is a game concept, not a released game. Your feedback will help us decide whether to develop it.",
+    returnToVote: "Share your opinion"
+  };
+
+  translations.hy.wordSolitairePage = {
+    title: "Բառային պասյանս",
+    eyebrow: "Խաղի գաղափար",
+    tagline: "Գտիր իմաստային կապերը։ Միավորիր քարտերը։",
+    intro: "Բառային պասյանսի գաղափար, որտեղ գտնում ես բառերի իմաստային կապերը, բացում թաքնված քարտերը և միավորում իրար առնչվող քարտերը։ Ծանոթացիր գաղափարին և օգնիր մեզ որոշել՝ արժե՞ այն կյանքի կոչել։",
+    audience: "Հայերեն խաղի գաղափար՝ հայախոսների համար։",
+    videoTitle: "Տես՝ ինչպես է աշխատում գաղափարը",
+    videoLead: "Դիտիր հայերեն նախադիտումը և ծանոթացիր առաջարկվող խաղի ընթացքին։",
+    mechanicsTitle: "Ինչպես խաղալз",
+    mechanicsLead: "Առաջնորդվիր բառերի իմաստով և մտածիր յուրաքանչյուր քայլի մասին։",
+    step1Title: "Գտիր կապերը",
+    step1Text: "Փնտրիր իմաստով կապված կամ նույն թեմատիկ խմբին պատկանող բառերը և միավորիր դրանց քարտերը։",
+    step2Title: "Բացիր թաքնված քարտերը",
+    step2Text: "Բացիր թաքնված քարտերը՝ նոր բառեր ու իմաստային կապեր գտնելու համար։",
+    step3Title: "Լրացրու թեմատիկ խմբերը",
+    step3Text: "Միավորիր իրար առնչվող քարտերը և լրացրու խմբերը՝ մինչև քայլերդ սպառվեն։",
+    galleryTitle: "Ծանոթացիր գաղափարին",
+    galleryLead: "Մոտիկից դիտիր հայերեն բառերը, քարտերն ու թեմատիկ խմբերը։",
+    feedbackEyebrow: "Օգնիր մեզ որոշել",
+    backToGames: "Վերադառնալ մեր խաղերին",
+    closingTitle: "Կցանկանայի՞ր խաղալ",
+    closingText: "Սա դեռ խաղի գաղափար է․ խաղը թողարկված չէ։ Քո կարծիքը կօգնի մեզ որոշել՝ արժե՞ սկսել դրա մշակումը։",
+    returnToVote: "Հայտնիր կարծիքդ"
+  };
+
+  translations.ru.wordSolitairePage = {
+    title: "Словесный пасьянс",
+    eyebrow: "Концепция игры",
+    tagline: "Находи смысловые связи. Объединяй карты.",
+    intro: "Идея словесного пасьянса, в котором ты находишь связи между словами, открываешь скрытые карты и объединяешь их по смыслу. Познакомься с концепцией и помоги нам решить, стоит ли создавать такую игру.",
+    audience: "Игра задумана на армянском языке для армяноязычной аудитории.",
+    videoTitle: "Посмотри, как устроена идея",
+    videoLead: "Посмотри превью на армянском, чтобы познакомиться с предлагаемой механикой.",
+    mechanicsTitle: "Как будет устроена игра",
+    mechanicsLead: "Ищи связи между словами и продумывай каждый ход.",
+    step1Title: "Находи связи",
+    step1Text: "Ищи слова, связанные по смыслу или принадлежащие одной категории, и объединяй их карты.",
+    step2Title: "Открывай скрытые карты",
+    step2Text: "Открывай скрытые карты, чтобы находить новые слова и смысловые связи.",
+    step3Title: "Собирай категории",
+    step3Text: "Объединяй связанные карты и завершай категории, пока не закончились ходы.",
+    galleryTitle: "Рассмотри концепцию",
+    galleryLead: "Познакомься ближе с армянскими словами, картами и категориями.",
+    feedbackEyebrow: "Помоги нам решить",
+    backToGames: "К нашим играм",
+    closingTitle: "Хотелось бы сыграть?",
+    closingText: "Пока это концепция: игра ещё не вышла. Твоё мнение поможет нам решить, стоит ли начинать разработку.",
+    returnToVote: "Поделиться мнением"
+  };
+
+  translations.en.common.comingSoon = translations.en.index.comingSoon;
+  translations.hy.common.comingSoon = translations.hy.index.comingSoon;
+  translations.ru.common.comingSoon = translations.ru.index.comingSoon;
+
+  translations.en.meta["word-solitaire"] = {
+    title: "Word Solitaire — Game Concept | ApriTouch",
+    description: "Explore an Armenian word solitaire concept: connect words, reveal hidden cards and complete categories in limited moves. Share your opinion."
+  };
+  translations.hy.meta["word-solitaire"] = {
+    title: "Բառային պասյանս — խաղի գաղափար | ApriTouch",
+    description: "Ծանոթացիր հայերեն բառային պասյանսի գաղափարին․ գտիր բառերի կապերը, բացիր քարտերը և լրացրու խմբերը՝ սահմանափակ քայլերով։ Հայտնիր կարծիքդ։"
+  };
+  translations.ru.meta["word-solitaire"] = {
+    title: "Словесный пасьянс — концепция игры | ApriTouch",
+    description: "Познакомься с идеей армянского словесного пасьянса: связывай слова, открывай карты и собирай категории за ограниченное число ходов. Поделись мнением."
+  };
+
   function detectLanguage() {
     const params = new URLSearchParams(window.location.search);
     const queryLanguage = normalizeLanguage(params.get("lang"));
