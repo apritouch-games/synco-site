@@ -140,6 +140,36 @@ const games = [
         pageDescription: "Познакомься с концепцией армянского словесного пасьянса и расскажи, хотелось бы тебе в него сыграть."
       }
     }
+  },
+  {
+    id: "sevenwords",
+    name: "7 bar",
+    logo: "images/games/sevenwords/logo.png",
+    icon: "images/games/sevenwords/icon.png",
+    googlePlayUrl: "",
+    appStoreUrl: "https://apps.apple.com/us/app/7-bar-hayeren-baraxax/id6850384911",
+    pageUrl: "games/sevenwords.html",
+    status: "available",
+    i18n: {
+      en: {
+        name: "7 Bar – Hayeren Baraxax",
+        tagline: "Questions, pictures and riddles.",
+        description: "Combine word fragments, solve riddles and discover seven hidden words in every level. Play entirely in Armenian.",
+        pageDescription: "7 Bar is an Armenian word puzzle game with 300 handcrafted levels, three game modes and seven hidden words in every level."
+      },
+      hy: {
+        name: "7 Bar – Հայերեն բառախաղ",
+        tagline: "Հարցեր, նկարներ և հանելուկներ։",
+        description: "Միավորիր բառերի մասերը, լուծիր հանելուկները և յուրաքանչյուր մակարդակում բացահայտիր յոթ թաքնված բառ։ Խաղա ամբողջությամբ հայերեն։",
+        pageDescription: "7 Bar-ը հայերեն բառային հանելուկ է՝ 300 ձեռքով ստեղծված մակարդակներով, երեք խաղային ռեժիմով և յուրաքանչյուր մակարդակում յոթ թաքնված բառով։"
+      },
+      ru: {
+        name: "7 Bar — армянская словесная игра",
+        tagline: "Вопросы, картинки и загадки.",
+        description: "Соединяйте части слов, решайте загадки и находите семь скрытых слов в каждом уровне. Игра полностью на армянском языке.",
+        pageDescription: "7 Bar — армянская словесная головоломка с 300 уровнями, тремя режимами и семью скрытыми словами в каждом уровне."
+      }
+    }
   }
 ];
 

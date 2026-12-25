@@ -1,0 +1,15 @@
+.sevenwords-hero { padding: 54px 0; background: linear-gradient(135deg, #dffcfb, #e7f5ff); overflow: hidden; }
+.sevenwords-hero__art { display: grid; place-items: center; gap: 18px; }
+.sevenwords-hero__header { width: 100%; max-width: 540px; border-radius: 24px; box-shadow: 0 18px 42px rgba(4, 61, 83, .18); }
+.sevenwords-hero__icon { width: 112px; height: 112px; border-radius: 24px; box-shadow: 0 12px 28px rgba(4, 61, 83, .2); }
+.sevenwords-hero .page-title { color: #073e58; }
+.sevenwords-hero .hero-subtitle { color: #0a768b; }
+.sevenwords-hero .button-row { margin-top: 24px; }
+.sevenwords-hero .btn-store { background: #087f91; color: #fff; }
+.sevenwords-note { color: #0a7182; font-weight: 700; margin-top: 12px; }
+.sevenwords-screenshots .screenshot-card img { background: #063f59; object-fit: cover; }
+@media (max-width: 760px) {
+  .sevenwords-hero { padding: 42px 0; }
+  .sevenwords-hero__header { border-radius: 18px; }
+  .sevenwords-hero__icon { width: 84px; height: 84px; border-radius: 18px; }
+}
