@@ -142,6 +142,36 @@ const games = [
     }
   },
   {
+    "id": "oneword",
+    "name": "Մեկ Տառ",
+    "logo": "images/games/oneword/header.png",
+    "icon": "images/games/oneword/icon.png",
+    "googlePlayUrl": "",
+    "appStoreUrl": "",
+    "pageUrl": "games/oneword.html",
+    "status": "comingSoon",
+    "i18n": {
+      "en": {
+        "name": "One Letter",
+        "tagline": "One letter can change everything.",
+        "description": "Turn a mouse into a fish or a hammer into coffee by changing just one letter. Play entirely in Armenian.",
+        "pageDescription": "Turn a mouse into a fish or a hammer into coffee by changing just one letter. Play entirely in Armenian."
+      },
+      "hy": {
+        "name": "Մեկ Տառ",
+        "tagline": "Մեկ տառը կարող է փոխել ամեն ինչ։",
+        "description": "Փոխիր ընդամենը մեկ տառ ու մկանը դարձրու ձուկ, իսկ մուրճը՝ սուրճ։ Խաղն ամբողջությամբ հայերեն է։",
+        "pageDescription": "Փոխիր ընդամենը մեկ տառ ու մկանը դարձրու ձուկ, իսկ մուրճը՝ սուրճ։ Խաղն ամբողջությամբ հայերեն է։"
+      },
+      "ru": {
+        "name": "Одна Буква",
+        "tagline": "Одна буква может изменить всё.",
+        "description": "Превратите мышь в рыбу, а молоток в кофе, заменив всего одну букву. Игра полностью на армянском языке.",
+        "pageDescription": "Превратите мышь в рыбу, а молоток в кофе, заменив всего одну букву. Игра полностью на армянском языке."
+      }
+    }
+  },
+  {
     id: "sevenwords",
     name: "7 bar",
     logo: "images/games/sevenwords/logo.png",

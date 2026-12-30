@@ -1940,6 +1940,77 @@
     supportText: "По вопросам, предложениям, сообщениям об ошибках или конфиденциальности используйте страницы поддержки и юридической информации ApriTouch."
   };
 
+  translations.en.oneword = {
+    title: "One Letter",
+    tagline: "One letter can change everything.",
+    description: "Turn a mouse into a fish or a hammer into coffee by changing just one letter. Play entirely in Armenian.",
+    question: "Would you play One Letter?",
+    subtitle: "Tell us what you think before launch.",
+    videoTitle: "Watch the words come to life",
+    videoLead: "Can you turn a mouse into a fish? In Armenian, it takes just one letter. What about turning a hammer into a cup of coffee?",
+    mechanicsTitle: "How to play",
+    intro: "Explore 200 handcrafted levels across eight game modes. The puzzles get trickier as you go, with daily rewards along the way.",
+    step1Title: "Find the odd word",
+    step1Text: "Read the sentence and change one letter to make it make sense. Later, you’ll need to spot several mistakes and work out how they’re connected.",
+    step2Title: "Look closely",
+    step2Text: "Find the object that doesn’t belong and watch it transform as you change the word. Hints can reveal a letter, point to a word or show you where to look.",
+    step3Title: "Beat the clock",
+    step3Text: "In the bonus game, unscramble three, four or five letters. Correct words earn extra time and coins. How many can you find?",
+    galleryTitle: "Inside the game",
+    galleryLead: "Explore the Armenian puzzles and animated transformations.",
+    unavailable: "Release notifications will be available soon.",
+    screenshot: "Screenshot"
+  };
+  translations.hy.oneword = {
+    title: "Մեկ Տառ",
+    tagline: "Մեկ տառը կարող է փոխել ամեն ինչ։",
+    description: "Փոխիր ընդամենը մեկ տառ ու մկանը դարձրու ձուկ, իսկ մուրճը՝ սուրճ։ Խաղն ամբողջությամբ հայերեն է։",
+    question: "Կխաղայի՞ր «Մեկ Տառ» խաղը։",
+    subtitle: "Մինչ խաղի թողարկումը կուզենք իմանալ կարծիքդ։",
+    videoTitle: "Տես՝ ինչպես են բառերը կենդանանում",
+    videoLead: "Կարո՞ղ ես մկանը ձուկ դարձնել։ Հայերենում դրա համար բավական է մեկ տառ փոխել։ Իսկ մուրճը կարո՞ղ ես դարձնել մի բաժակ սուրճ։",
+    mechanicsTitle: "Ինչպե՞ս խաղալ",
+    intro: "Քեզ սպասում են 200 խնամքով կազմված մակարդակ, 8 խաղային ռեժիմ և ամենօրյա պարգևներ։ Առաջադրանքներն աստիճանաբար բարդանում են։",
+    step1Title: "Գտիր սխալ բառը",
+    step1Text: "Կարդա նախադասությունը և փոխիր մեկ տառ, որ այն իմաստ ստանա։ Հետո պետք է գտնես մի քանի սխալ բառ ու բացահայտես դրանց միջև եղած կապը։",
+    step2Title: "Ուշադիր նայիր նկարին",
+    step2Text: "Գտիր ավելորդ առարկան, փոխիր բառի մի տառն ու տես՝ ինչպես է պատկերը փոխվում։ Հուշումները կօգնեն բացել տառը, գտնել սխալ բառը կամ ցույց կտան՝ ուր նայել։",
+    step3Title: "Մրցիր ժամանակի դեմ",
+    step3Text: "Բոնուսային խաղում խառնված 3, 4 կամ 5 տառերից բառեր կազմիր։ Ճիշտ պատասխանների համար կստանաս լրացուցիչ ժամանակ ու մետաղադրամներ։ Քանի՞ բառ կհասցնես գտնել։",
+    galleryTitle: "Կադրեր խաղից",
+    galleryLead: "Դիտիր հայերեն հանելուկներն ու բառերի զվարճալի կերպարանափոխությունները։",
+    unavailable: "Շուտով կկարողանաս բաժանորդագրվել խաղի թողարկման ծանուցմանը։",
+    screenshot: "Կադր"
+  };
+  translations.ru.oneword = {
+    title: "Одна Буква",
+    tagline: "Одна буква может изменить всё.",
+    description: "Превратите мышь в рыбу, а молоток в кофе, заменив всего одну букву. Игра полностью на армянском языке.",
+    question: "Сыграли бы в «Одну Букву»?",
+    subtitle: "Поделитесь мнением до выхода игры.",
+    videoTitle: "Посмотрите, как оживают слова",
+    videoLead: "Можно ли превратить мышь в рыбу? В армянском языке для этого достаточно заменить одну букву. А как превратить молоток в чашку кофе?",
+    mechanicsTitle: "Как играть",
+    intro: "Вас ждут 200 уровней, созданных вручную, восемь режимов и ежедневные награды. С каждым уровнем задачи становятся сложнее.",
+    step1Title: "Найдите ошибку",
+    step1Text: "Прочитайте предложение и замените одну букву в неподходящем слове, чтобы вернуть фразе смысл. Дальше придётся искать сразу несколько ошибок и находить связь между ними.",
+    step2Title: "Присмотритесь к картинке",
+    step2Text: "Найдите лишний предмет и измените букву в его названии. Картинка оживёт прямо на глазах. Подсказки откроют букву, укажут на слово или покажут, куда смотреть.",
+    step3Title: "Успейте за отведённое время",
+    step3Text: "В бонусной игре составляйте слова из трёх, четырёх или пяти перемешанных букв. Верные ответы приносят дополнительное время и монеты. Сколько слов вы найдёте?",
+    galleryTitle: "Кадры из игры",
+    galleryLead: "Рассмотрите армянские загадки и забавные превращения слов.",
+    unavailable: "Подписка на уведомление о выходе игры скоро откроется.",
+    screenshot: "Снимок экрана"
+  };
+  for (const lang of ["en", "hy", "ru"]) {
+    const copy = translations[lang].oneword;
+    translations[lang].meta.oneword = { title: copy.title + " | ApriTouch", description: copy.description };
+    for (let n = 1; n <= 8; n++) {
+      copy["image0" + n] = copy.title + " — " + copy.screenshot + " " + n;
+    }
+  }
+
   window.ApriTouchI18n = {
     translations,
     supportedLanguages,

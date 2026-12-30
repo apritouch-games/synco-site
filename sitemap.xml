@@ -210,4 +210,25 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/sevenwords.html?lang=ru" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/sevenwords.html?lang=en" />
   </url>
+  <url>
+    <loc>https://apritouch.com/games/oneword.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/oneword.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/oneword.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/oneword.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/oneword.html?lang=en" />
+  </url>
+  <url>
+    <loc>https://apritouch.com/games/oneword.html?lang=hy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/oneword.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/oneword.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/oneword.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/oneword.html?lang=en" />
+  </url>
+  <url>
+    <loc>https://apritouch.com/games/oneword.html?lang=ru</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apritouch.com/games/oneword.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="hy" href="https://apritouch.com/games/oneword.html?lang=hy" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apritouch.com/games/oneword.html?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apritouch.com/games/oneword.html?lang=en" />
+  </url>
 </urlset>

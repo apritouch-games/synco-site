@@ -1,6 +1,9 @@
 (function () {
   "use strict";
 
+  const isOneWord = document.body.dataset.page === "oneword";
+  const gameName = isOneWord ? "oneword" : "word_solitaire";
+  const storagePrefix = isOneWord ? "apritouch.oneword" : "apritouch.wordSolitaire";
   const signupIdentities = new Map();
   const guidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -20,7 +23,7 @@
     const normalized = email.trim().toLowerCase();
     const digest = await window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(normalized));
     const hash = Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("");
-    const key = `apritouch.wordSolitaire.signup.v1.${gameId}.${hash}`;
+    const key = `${storagePrefix}.signup.v1.${gameId}.${hash}`;
     if (signupIdentities.has(key)) return signupIdentities.get(key);
     let identity;
     try {
@@ -34,7 +37,7 @@
   }
 
   async function submitReleaseNotification({ email, consent }) {
-    const config = window.ApriTouchConfig?.wordSolitaireSignup;
+    const config = window.ApriTouchConfig?.[isOneWord ? "onewordSignup" : "wordSolitaireSignup"];
     if (!consent || !email || !config?.url || !config?.gameId) throw new Error("Signup unavailable");
     const identity = await signupIdentity(email, config.gameId);
     const endpoint = new URL(config.url);
@@ -69,8 +72,8 @@
     const banner = document.getElementById("word-solitaire-promo");
     if (!banner) return;
 
-    const storageKey = "apritouch.wordSolitaire.vote.v1";
-    const legacyStorageKey = "apritouch.wordSolitaire.interested.v1";
+    const storageKey = `${storagePrefix}.vote.v1`;
+    const legacyStorageKey = `${storagePrefix}.interested.v1`;
     const surface = banner.dataset.wsSurface === "game_page" ? "game_page" : "homepage";
     const interest = banner.querySelector("[data-ws-interest]");
     const interestLabel = banner.querySelector("[data-ws-interest-label]");
@@ -87,7 +90,8 @@
       const allowedPaths = new Set([
         siteRoot.pathname,
         new URL("index.html", siteRoot).pathname,
-        new URL("games/word-solitaire.html", siteRoot).pathname
+        new URL("games/word-solitaire.html", siteRoot).pathname,
+        new URL("games/oneword.html", siteRoot).pathname
       ]);
       (links || document.querySelectorAll("a[href]")).forEach((link) => {
         let destination;
@@ -144,11 +148,11 @@
       if (typeof window.gtag !== "function") return;
       try {
         const metadata = {
-          game_name: "word_solitaire",
+          game_name: gameName,
           language: window.ApriTouchI18n?.getLanguage() || "en",
           surface
         };
-        window.gtag("event", name, metadata);
+        window.gtag("event", name.replace(/^word_solitaire/, gameName), metadata);
       } catch (_) {
         // Analytics availability must not prevent interaction with the banner.
       }
@@ -393,6 +397,12 @@
     const consentError = banner.querySelector("[data-ws-consent-error]");
     const signupStatus = banner.querySelector("[data-ws-signup-status]");
     if (form && email && consent) {
+      if (isOneWord && !window.ApriTouchConfig?.onewordSignup?.gameId) {
+        form.hidden = true;
+        banner.querySelector(".ws-game-or").hidden = true;
+        setTranslatedLabel(banner.querySelector("#ws-game-email-title"), "oneword.unavailable");
+        return;
+      }
       let touched = false;
       let consentTouched = false;
       let started = false;

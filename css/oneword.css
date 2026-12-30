@@ -1,0 +1,23 @@
+.ow-preview, [data-page="oneword"] .ws-game-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  background: linear-gradient(125deg, #17335e, #146b89);
+  color: white;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.ow-preview { margin-block: 24px; padding: 0; }
+.ow-preview img, [data-page="oneword"] .ws-game-hero__art img { width: 100%; height: auto; display: block; }
+.ow-preview > div, [data-page="oneword"] .ws-game-hero__copy { padding: clamp(20px, 3vw, 40px); width: 100%; }
+.ow-preview h2 { color: white; margin: 12px 0 6px; font-size: clamp(28px, 3vw, 42px); }
+.ow-preview p { margin: 0 0 20px; color: #e1faff; }
+.ow-preview .btn { background: #ffda57; color: #14284b; }
+[data-page="oneword"] .ws-game-hero__art { position: static; width: auto; height: auto; order: 1; margin: 16px; border-radius: 18px; overflow: hidden; }
+[data-page="oneword"] .ws-game-hero__art::after { display: none; }
+[data-page="oneword"] .ws-gallery__item { aspect-ratio: 1206 / 2622; }
+[data-page="oneword"] .ws-game-video { aspect-ratio: 886 / 1920; }
+@media (max-width: 760px) {
+  .ow-preview, [data-page="oneword"] .ws-game-hero { grid-template-columns: 1fr; }
+  [data-page="oneword"] .ws-game-hero__art { order: 0; margin: 0; border-radius: 0; }
+}
