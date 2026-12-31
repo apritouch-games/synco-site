@@ -1,9 +1,6 @@
 (function () {
   "use strict";
 
-  const isOneWord = document.body.dataset.page === "oneword";
-  const gameName = isOneWord ? "oneword" : "word_solitaire";
-  const storagePrefix = isOneWord ? "apritouch.oneword" : "apritouch.wordSolitaire";
   const signupIdentities = new Map();
   const guidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 
@@ -16,7 +13,7 @@
     return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
   }
 
-  async function signupIdentity(email, gameId) {
+  async function signupIdentity(email, gameId, storagePrefix) {
     // The API identifies registrations by device, not username. Reuse an ID
     // only for the same address; otherwise an old device can falsely confirm
     // a different address. Persist a digest and random IDs, never the email.
@@ -36,10 +33,10 @@
     return identity;
   }
 
-  async function submitReleaseNotification({ email, consent }) {
+  async function submitReleaseNotification({ email, consent, isOneWord, storagePrefix }) {
     const config = window.ApriTouchConfig?.[isOneWord ? "onewordSignup" : "wordSolitaireSignup"];
     if (!consent || !email || !config?.url || !config?.gameId) throw new Error("Signup unavailable");
-    const identity = await signupIdentity(email, config.gameId);
+    const identity = await signupIdentity(email, config.gameId, storagePrefix);
     const endpoint = new URL(config.url);
     endpoint.searchParams.set("hintsCount", "0");
     const controller = new AbortController();
@@ -71,16 +68,6 @@
   function setupPromo() {
     const banner = document.getElementById("word-solitaire-promo");
     if (!banner) return;
-
-    const storageKey = `${storagePrefix}.vote.v1`;
-    const legacyStorageKey = `${storagePrefix}.interested.v1`;
-    const surface = banner.dataset.wsSurface === "game_page" ? "game_page" : "homepage";
-    const interest = banner.querySelector("[data-ws-interest]");
-    const interestLabel = banner.querySelector("[data-ws-interest-label]");
-    const notInterested = banner.querySelector("[data-ws-not-interested]");
-    const notInterestedLabel = banner.querySelector("[data-ws-not-interested-label]");
-    const confirmation = banner.querySelector("[data-ws-confirmation]");
-
     function preserveCampaignLinks(links) {
       const currentUrl = new URL(window.location.href);
       const campaignKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "utm_id"];
@@ -121,6 +108,24 @@
     }
     // Cover later inserted cards, keyboard activation and opening a new tab.
     ["click", "auxclick", "contextmenu"].forEach((name) => document.addEventListener(name, preserveActivatedLink, true));
+
+
+    setupGame(banner, document.body.dataset.page === "oneword");
+    const second = document.getElementById("oneword-promo");
+    if (second) setupGame(second, true);
+  }
+
+  function setupGame(banner, isOneWord) {
+    const gameName = isOneWord ? "oneword" : "word_solitaire";
+    const storagePrefix = isOneWord ? "apritouch.oneword" : "apritouch.wordSolitaire";
+    const storageKey = `${storagePrefix}.vote.v1`;
+    const legacyStorageKey = `${storagePrefix}.interested.v1`;
+    const surface = banner.dataset.wsSurface === "game_page" ? "game_page" : "homepage";
+    const interest = banner.querySelector("[data-ws-interest]");
+    const interestLabel = banner.querySelector("[data-ws-interest-label]");
+    const notInterested = banner.querySelector("[data-ws-not-interested]");
+    const notInterestedLabel = banner.querySelector("[data-ws-not-interested-label]");
+    const confirmation = banner.querySelector("[data-ws-confirmation]");
 
     function validVote(value) {
       return value === "interest" || value === "not_interested";
@@ -214,10 +219,11 @@
       let viewed = false;
       let observer;
       function recordView() {
-        if (viewed || document.visibilityState === "hidden") return;
+        if (viewed || banner.inert || document.visibilityState === "hidden") return;
         viewed = true;
         track("word_solitaire_banner_view");
         observer?.disconnect();
+        banner.removeEventListener("slidevisible", checkVisibility);
         window.removeEventListener("scroll", checkVisibility);
         window.removeEventListener("resize", checkVisibility);
         document.removeEventListener("visibilitychange", checkVisibility);
@@ -238,7 +244,25 @@
         window.addEventListener("resize", checkVisibility);
         checkVisibility();
       }
+      banner.addEventListener("slidevisible", checkVisibility);
       document.addEventListener("visibilitychange", checkVisibility);
+    }
+    if (!isOneWord) {
+      document.addEventListener("click", event => {
+        const link = event.target.closest("[data-solitaire-play], [data-solitaire-apple]");
+        if (!link) return;
+        track(link.hasAttribute("data-solitaire-play") ? "word_solitaire_google_play_clicked" : "app_store_click");
+      });
+      const notify = banner.querySelector("[data-ios-notify]");
+      const signup = banner.querySelector("[data-ios-signup]");
+      notify?.addEventListener("click", () => {
+        signup.hidden = !signup.hidden;
+        notify.setAttribute("aria-expanded", String(!signup.hidden));
+        if (!signup.hidden) {
+          track("word_solitaire_ios_notify_clicked");
+          signup.querySelector("input[type=email]")?.focus();
+        }
+      });
     }
     if (surface === "game_page") track("word_solitaire_page_view");
     else observeBanner();
@@ -268,7 +292,7 @@
       };
     }
 
-    const dialog = document.getElementById("word-solitaire-video");
+    const dialog = isOneWord ? null : document.getElementById("word-solitaire-video");
     const videoButtons = banner.querySelectorAll("[data-ws-video-open]");
     const video = dialog?.querySelector("[data-ws-video]");
     const videoError = dialog?.querySelector("[data-ws-video-error]");
@@ -334,7 +358,7 @@
       window.addEventListener("pageshow", () => { pageHidden = false; });
     }
 
-    const imageDialog = document.getElementById("word-solitaire-image");
+    const imageDialog = banner.id === "oneword-promo" ? null : document.getElementById("word-solitaire-image");
     const previewImage = imageDialog?.querySelector("[data-ws-image]");
     const imageCaption = imageDialog?.querySelector("[data-ws-image-caption]");
     if (imageDialog && previewImage) {
@@ -391,16 +415,17 @@
     }
 
     const form = banner.querySelector("[data-ws-form]");
-    const email = banner.querySelector("#word-solitaire-email");
+    const email = form?.querySelector('[type="email"]');
     const emailError = banner.querySelector("[data-ws-email-error]");
-    const consent = banner.querySelector("#word-solitaire-consent");
+    const consent = form?.querySelector('[type="checkbox"]');
     const consentError = banner.querySelector("[data-ws-consent-error]");
     const signupStatus = banner.querySelector("[data-ws-signup-status]");
     if (form && email && consent) {
       if (isOneWord && !window.ApriTouchConfig?.onewordSignup?.gameId) {
         form.hidden = true;
-        banner.querySelector(".ws-game-or").hidden = true;
-        setTranslatedLabel(banner.querySelector("#ws-game-email-title"), "oneword.unavailable");
+        const divider = banner.querySelector(".ws-game-or");
+        if (divider) divider.hidden = true;
+        setTranslatedLabel(banner.querySelector("#ws-game-email-title, #ow-email-title"), "oneword.unavailable");
         return;
       }
       let touched = false;
@@ -440,7 +465,7 @@
         }
         if (signupStatus) {
           signupStatus.dataset.state = state === "saving" ? "pending" : state;
-          setTranslatedLabel(signupStatus, state === "saving" ? "wordSolitaire.emailSaving" : state === "success" ? "wordSolitaire.emailSuccess" : "wordSolitaire.emailFailed");
+          setTranslatedLabel(signupStatus, state === "saving" ? "wordSolitaire.emailSaving" : state === "success" ? (isOneWord ? "wordSolitaire.emailSuccess" : "solitaireRelease.emailSuccess") : "wordSolitaire.emailFailed");
           signupStatus.hidden = false;
         }
       }
@@ -478,12 +503,12 @@
           track("word_solitaire_email_submit");
         }
         try {
-          const result = await submitReleaseNotification({ email: address, consent: consent.checked });
+          const result = await submitReleaseNotification({ email: address, consent: consent.checked, isOneWord, storagePrefix });
           saved = result.success === true;
           renderSignupState("success");
           // Retrying an address already registered on this browser must not
           // count as another new subscription. No address or IDs enter GA.
-          if (result.newRegistration) track("word_solitaire_email_subscribed");
+          if (result.newRegistration) track(isOneWord ? "oneword_email_subscribed" : "word_solitaire_ios_email_subscribed");
         } catch (_) {
           // Do not display API messages: they can contain submitted identifiers.
           // A timeout can happen after a save; the same IDs make retry safe.

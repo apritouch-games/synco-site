@@ -23,12 +23,14 @@
   <link rel="stylesheet" href="css/main.css?v=20261022-footer1">
   <link rel="stylesheet" href="css/word-solitaire-promo.css?v=20261201-signup1">
   <link rel="stylesheet" href="css/word-solitaire-page.css?v=20261201-page1">
-  <link rel="stylesheet" href="css/oneword.css">
+  <link rel="stylesheet" href="css/releases.css?v=wsAndroid1">
+  <link rel="stylesheet" href="css/oneword.css?v=wsAndroid1">
   <script src="js/site-config.js?v=20261201-signup1" defer></script>
-  <script src="js/i18n.js?v=oneword1" defer></script>
-  <script src="js/games-data.js?v=oneword1" defer></script>
-  <script src="js/app.js?v=20261022-footer1" defer></script>
-  <script src="js/word-solitaire-promo.js?v=oneword1" defer></script>
+  <script src="js/i18n.js?v=wsAndroid1" defer></script>
+  <script src="js/games-data.js?v=wsAndroid1" defer></script>
+  <script src="js/app.js?v=wsAndroid1" defer></script>
+  <script src="js/word-solitaire-promo.js?v=wsAndroid1" defer></script>
+  <script src="js/release-slider.js?v=wsAndroid1" defer></script>
 </head>
 
 <body data-base="" data-page="index" data-canonical-path="/">
@@ -111,87 +113,140 @@
         </div>
       </section>
 
-      <section class="ws-promo-section" id="word-solitaire-promo" aria-labelledby="ws-promo-question">
-        <div class="container ws-promo-container">
-          <div class="ws-promo">
-            <div class="ws-promo__art">
-              <span class="ws-visually-hidden" role="img" aria-label="Բառային պասյանս — Armenian word solitaire" data-i18n-attr="aria-label:wordSolitaire.artworkLabel"></span>
-              <div class="ws-promo__copy">
-                <h2 id="ws-promo-question" data-i18n="wordSolitaire.question">Would you like us to release this game?</h2>
-                <p class="ws-promo__subtitle" data-i18n="wordSolitaire.subtitle">Your feedback will help us decide.</p>
-                <div class="ws-promo__choices">
-                  <div class="ws-promo__vote">
-                    <button class="ws-button ws-button--interest" type="button" data-ws-interest aria-describedby="ws-interest-confirmation"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11H3V10zm0 0 5-7c2 0 3 2 2 4l-1 3h6a2 2 0 0 1 2 2l-2 7a3 3 0 0 1-3 2H7"/></svg><span data-ws-interest-label data-i18n="wordSolitaire.interest">I'm interested</span></button>
-                    <p class="ws-promo__thanks" id="ws-interest-confirmation" data-ws-confirmation role="status" hidden data-i18n="wordSolitaire.thanks">Thank you! Your opinion matters to us.</p>
-                  </div>
-                  <span class="ws-promo__or" data-i18n="wordSolitaire.or">or</span>
-                  <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game is released?" data-i18n-attr="aria-label:wordSolitaire.emailTitle" aria-describedby="ws-signup-notice">
-                    <label class="ws-visually-hidden" for="word-solitaire-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
-                    <div class="ws-signup__row">
-                      <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-                      <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error ws-signup-notice" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
-                      <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
-                    </div>
-                    <p class="ws-signup__error" id="ws-email-error" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
-                    <label class="ws-signup__consent"><input id="word-solitaire-consent" type="checkbox" required aria-describedby="ws-consent-error"><span data-i18n="wordSolitaire.consent">I agree to receive an email notification when this game is released.</span></label>
-                    <p class="ws-signup__error" id="ws-consent-error" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
-                    <p class="ws-signup__notice" id="ws-signup-notice" data-i18n="wordSolitaire.emailNotice">We'll email you when the game is released.</p>
-                    <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="wordSolitaire.emailSuccess">Saved! We'll email you when the game is released.</p>
-                  </form>
-                </div>
-              </div>
-            </div>
-            <div class="ws-gallery">
-              <div class="ws-gallery__heading">
-                <div><h3 data-i18n="wordSolitaire.galleryTitle">Take a closer look</h3><p data-i18n="wordSolitaire.galleryHint">Explore the images or watch the video.</p></div>
-                <div class="ws-gallery__arrows">
-                  <button type="button" data-ws-gallery-prev aria-controls="ws-gallery-track" aria-label="Previous image" data-i18n-attr="aria-label:wordSolitaire.galleryPrevious"><span aria-hidden="true">←</span></button>
-                  <button type="button" data-ws-gallery-next aria-controls="ws-gallery-track" aria-label="Next image" data-i18n-attr="aria-label:wordSolitaire.galleryNext"><span aria-hidden="true">→</span></button>
-                </div>
-              </div>
-              <div class="ws-gallery__track" id="ws-gallery-track" data-ws-gallery role="group" aria-label="Բառային պասյանս — images and video" data-i18n-attr="aria-label:wordSolitaire.galleryLabel">
-                <button class="ws-gallery__item ws-gallery__item--video" type="button" data-ws-video-open aria-haspopup="dialog" aria-controls="word-solitaire-video" aria-label="Watch the video" data-i18n-attr="aria-label:wordSolitaire.watch">
-                  <img src="images/games/word-solitaire/promo/promo_01.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                  <span class="ws-gallery__play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4v16l13-8z"/></svg></span>
-                  <span class="ws-gallery__video-label" data-i18n="wordSolitaire.watch">Watch the video</span>
-                </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_01.webp" data-ws-image-key="wordSolitaire.image01" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 1" data-i18n-attr="aria-label:wordSolitaire.image01">
-                    <img src="images/games/word-solitaire/promo/promo_01.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">01</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_02.webp" data-ws-image-key="wordSolitaire.image02" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 2" data-i18n-attr="aria-label:wordSolitaire.image02">
-                    <img src="images/games/word-solitaire/promo/promo_02.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">02</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_03.webp" data-ws-image-key="wordSolitaire.image03" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 3" data-i18n-attr="aria-label:wordSolitaire.image03">
-                    <img src="images/games/word-solitaire/promo/promo_03.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">03</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_04.webp" data-ws-image-key="wordSolitaire.image04" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 4" data-i18n-attr="aria-label:wordSolitaire.image04">
-                    <img src="images/games/word-solitaire/promo/promo_04.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">04</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_05.webp" data-ws-image-key="wordSolitaire.image05" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 5" data-i18n-attr="aria-label:wordSolitaire.image05">
-                    <img src="images/games/word-solitaire/promo/promo_05.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">05</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_06.webp" data-ws-image-key="wordSolitaire.image06" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 6" data-i18n-attr="aria-label:wordSolitaire.image06">
-                    <img src="images/games/word-solitaire/promo/promo_06.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">06</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_07.webp" data-ws-image-key="wordSolitaire.image07" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 7" data-i18n-attr="aria-label:wordSolitaire.image07">
-                    <img src="images/games/word-solitaire/promo/promo_07.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">07</span>
-                  </button>
-                  <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_08.webp" data-ws-image-key="wordSolitaire.image08" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 8" data-i18n-attr="aria-label:wordSolitaire.image08">
-                    <img src="images/games/word-solitaire/promo/promo_08.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
-                    <span class="ws-gallery__number" aria-hidden="true">08</span>
-                  </button>
-              </div>
-            </div>
-          </div>
+      <div class="release-slider" data-slider>
+        <div class="release-switch" role="group" data-i18n-attr="aria-label:common.navGames">
+          <button type="button" aria-controls="word-solitaire-promo" aria-pressed="true" data-game-title="word-solitaire">Բառային պասյանս</button>
+          <button type="button" aria-controls="oneword-promo" aria-pressed="false" data-game-title="oneword">Մեկ Տառ</button>
+          <button type="button" data-rotation data-i18n-attr="aria-label:solitaireRelease.pause">Ⅱ</button>
         </div>
-      </section>
+        <div class="release-slides">
+          <section class="ws-promo-section" id="word-solitaire-promo" data-solitaire-release aria-labelledby="ws-promo-question">
+            <div class="container ws-promo-container">
+              <div class="ws-promo">
+                <div class="ws-promo__art">
+                  <span class="ws-visually-hidden" role="img" aria-label="Բառային պասյանս — Armenian word solitaire" data-i18n-attr="aria-label:wordSolitaire.artworkLabel"></span>
+                  <div class="ws-promo__copy">
+                    <h2 id="ws-promo-question" data-both-stores="bothTitle" data-i18n="solitaireRelease.playTitle">Now on Google Play</h2>
+                    <p class="ws-promo__subtitle" data-both-stores="bothLead" data-i18n="solitaireRelease.playLead">Download and play for free.</p>
+                    <div class="release-actions">
+                      <a class="ws-button" data-solitaire-play data-i18n="solitaireRelease.playButton">Get it on Google Play</a>
+                      <a class="ws-button" data-solitaire-apple hidden>App Store</a>
+                      <button class="ws-button" type="button" data-ios-notify aria-controls="ios-signup" aria-expanded="false">
+                        <span data-i18n="solitaireRelease.iosSoon">App Store · Coming soon</span>
+                        <strong data-i18n="solitaireRelease.notify">Notify me about iOS</strong>
+                      </button>
+                    </div>
+                    <a class="release-details" href="games/word-solitaire.html" data-keep-lang data-i18n="common.learnMore">Learn More</a>
+                    <div id="ios-signup" data-ios-signup hidden>
+                      <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game launches on iOS?" data-i18n-attr="aria-label:solitaireRelease.emailTitle" aria-describedby="ws-signup-notice">
+                        <label class="ws-visually-hidden" for="word-solitaire-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
+                        <div class="ws-signup__row">
+                          <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+                          <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error ws-signup-notice" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
+                          <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
+                        </div>
+                        <p class="ws-signup__error" id="ws-email-error" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
+                        <label class="ws-signup__consent"><input id="word-solitaire-consent" type="checkbox" required aria-describedby="ws-consent-error"><span data-i18n="solitaireRelease.consent">I agree to receive an email notification when this game launches on iOS.</span></label>
+                        <p class="ws-signup__error" id="ws-consent-error" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
+                        <p class="ws-signup__notice" id="ws-signup-notice" data-i18n="solitaireRelease.emailTitle">We'll email you when the game launches on iOS.</p>
+                        <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="solitaireRelease.emailSuccess">Saved! We'll email you when the game launches on iOS.</p>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+                <div class="ws-gallery">
+                  <div class="ws-gallery__heading">
+                    <div><h3 data-i18n="wordSolitaire.galleryTitle">Take a closer look</h3><p data-i18n="wordSolitaire.galleryHint">Explore the images or watch the video.</p></div>
+                    <div class="ws-gallery__arrows">
+                      <button type="button" data-ws-gallery-prev aria-controls="ws-gallery-track" aria-label="Previous image" data-i18n-attr="aria-label:wordSolitaire.galleryPrevious"><span aria-hidden="true">←</span></button>
+                      <button type="button" data-ws-gallery-next aria-controls="ws-gallery-track" aria-label="Next image" data-i18n-attr="aria-label:wordSolitaire.galleryNext"><span aria-hidden="true">→</span></button>
+                    </div>
+                  </div>
+                  <div class="ws-gallery__track" id="ws-gallery-track" data-ws-gallery role="group" aria-label="Բառային պասյանս — images and video" data-i18n-attr="aria-label:wordSolitaire.galleryLabel">
+                    <button class="ws-gallery__item ws-gallery__item--video" type="button" data-ws-video-open aria-haspopup="dialog" aria-controls="word-solitaire-video" aria-label="Watch the video" data-i18n-attr="aria-label:wordSolitaire.watch">
+                      <img src="images/games/word-solitaire/promo/promo_01.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                      <span class="ws-gallery__play" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4v16l13-8z"/></svg></span>
+                      <span class="ws-gallery__video-label" data-i18n="wordSolitaire.watch">Watch the video</span>
+                    </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_01.webp" data-ws-image-key="wordSolitaire.image01" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 1" data-i18n-attr="aria-label:wordSolitaire.image01">
+                        <img src="images/games/word-solitaire/promo/promo_01.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">01</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_02.webp" data-ws-image-key="wordSolitaire.image02" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 2" data-i18n-attr="aria-label:wordSolitaire.image02">
+                        <img src="images/games/word-solitaire/promo/promo_02.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">02</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_03.webp" data-ws-image-key="wordSolitaire.image03" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 3" data-i18n-attr="aria-label:wordSolitaire.image03">
+                        <img src="images/games/word-solitaire/promo/promo_03.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">03</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_04.webp" data-ws-image-key="wordSolitaire.image04" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 4" data-i18n-attr="aria-label:wordSolitaire.image04">
+                        <img src="images/games/word-solitaire/promo/promo_04.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">04</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_05.webp" data-ws-image-key="wordSolitaire.image05" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 5" data-i18n-attr="aria-label:wordSolitaire.image05">
+                        <img src="images/games/word-solitaire/promo/promo_05.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">05</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_06.webp" data-ws-image-key="wordSolitaire.image06" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 6" data-i18n-attr="aria-label:wordSolitaire.image06">
+                        <img src="images/games/word-solitaire/promo/promo_06.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">06</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_07.webp" data-ws-image-key="wordSolitaire.image07" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 7" data-i18n-attr="aria-label:wordSolitaire.image07">
+                        <img src="images/games/word-solitaire/promo/promo_07.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">07</span>
+                      </button>
+                      <button class="ws-gallery__item" type="button" data-ws-image-open data-ws-image-src="images/games/word-solitaire/promo/promo_08.webp" data-ws-image-key="wordSolitaire.image08" aria-haspopup="dialog" aria-controls="word-solitaire-image" aria-label="Բառային պասյանս — preview 8" data-i18n-attr="aria-label:wordSolitaire.image08">
+                        <img src="images/games/word-solitaire/promo/promo_08.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+                        <span class="ws-gallery__number" aria-hidden="true">08</span>
+                      </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="oneword-promo" class="ws-promo-section" aria-labelledby="ow-title" inert>
+            <div class="container ws-promo-container ow-preview">
+              <div class="ow-art">
+                <img src="images/games/oneword/header.png" width="1024" height="500" alt="" loading="lazy">
+                <div class="ow-shots" aria-hidden="true">
+                  <img src="images/games/oneword/1.png" alt="" width="1206" height="2622" loading="lazy">
+                  <img src="images/games/oneword/3.png" alt="" width="1206" height="2622" loading="lazy">
+                  <img src="images/games/oneword/5.png" alt="" width="1206" height="2622" loading="lazy">
+                </div>
+              </div>
+              <div class="ow-copy">
+                <span class="ws-game-status" data-i18n="common.comingSoon"></span>
+                <h2 id="ow-title" data-i18n="oneword.title">Մեկ Տառ</h2>
+                <p data-i18n="oneword.description"></p>
+                <a href="games/oneword.html" data-keep-lang class="release-details" data-i18n="common.learnMore">Learn More</a>
+                <h3 data-i18n="oneword.question"></h3>
+                <div class="ws-game-votes">
+                  <button class="ws-button ws-button--interest" type="button" data-ws-interest><span data-ws-interest-label data-i18n="wordSolitaire.interest"></span></button>
+                  <button class="ws-button ws-button--decline" type="button" data-ws-not-interested><span data-ws-not-interested-label data-i18n="wordSolitaire.notInterested"></span></button>
+                </div>
+                <p data-ws-confirmation role="status" hidden data-i18n="wordSolitaire.thanks"></p>
+                <div class="ws-game-or"><span data-i18n="wordSolitaire.or"></span></div>
+                <h3 id="ow-email-title" data-i18n="wordSolitaire.emailTitle"></h3>
+                <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game is released?" data-i18n-attr="aria-label:wordSolitaire.emailTitle" aria-describedby="ws-signup-notice-ow">
+                  <label class="ws-visually-hidden" for="ow-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
+                  <div class="ws-signup__row">
+                    <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+                    <input id="ow-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error-ow ws-signup-notice-ow" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
+                    <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
+                  </div>
+                  <p class="ws-signup__error" id="ws-email-error-ow" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
+                  <label class="ws-signup__consent"><input id="ow-consent" type="checkbox" required aria-describedby="ws-consent-error-ow"><span data-i18n="wordSolitaire.consent">I agree to receive an email notification when this game is released.</span></label>
+                  <p class="ws-signup__error" id="ws-consent-error-ow" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
+                  <p class="ws-signup__notice" id="ws-signup-notice-ow" data-i18n="wordSolitaire.emailNotice">We'll email you when the game is released.</p>
+                  <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="wordSolitaire.emailSuccess">Saved! We'll email you when the game is released.</p>
+                </form>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
 
       <dialog class="ws-media-dialog ws-image-dialog" id="word-solitaire-image" aria-labelledby="ws-image-title">
         <div class="ws-video-dialog__header">
@@ -211,15 +266,6 @@
         <p class="ws-video-dialog__error" data-ws-video-error role="status" hidden data-i18n="wordSolitaire.videoError">The video could not load. Please try again later.</p>
       </dialog>
 
-      <section class="container ow-preview" aria-labelledby="ow-title">
-        <img src="images/games/oneword/header.png" width="1024" height="500" alt="" loading="lazy">
-        <div>
-          <span class="ws-game-status" data-i18n="common.comingSoon"></span>
-          <h2 id="ow-title" data-i18n="oneword.title">Մեկ Տառ</h2>
-          <p data-i18n="oneword.tagline"></p>
-          <a href="games/oneword.html" data-keep-lang class="btn" data-i18n="common.learnMore">Learn More</a>
-        </div>
-      </section>
       <section class="section" id="games" aria-labelledby="games-title">
         <div class="container">
           <div class="section-header">

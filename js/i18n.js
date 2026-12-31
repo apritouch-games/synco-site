@@ -1533,15 +1533,31 @@
     sharedVoteNote: "В этом браузере твой голос учитывается один раз."
   });
 
+  translations.en.solitaireRelease = {
+    playTitle: "Now on Google Play",
+    playLead: "Download and play for free.",
+    playButton: "Get it on Google Play",
+    iosSoon: "App Store · Coming soon",
+    notify: "Notify me about iOS",
+    emailTitle: "Get an email when Word Solitaire launches on iOS.",
+    consent: "I agree to receive an email when Word Solitaire is released on iOS.",
+    emailSuccess: "Saved! We’ll email you when Word Solitaire is available on iOS.",
+    pause: "Pause slideshow",
+    resume: "Resume slideshow",
+    download: "Get the game",
+    bothTitle: "Available now",
+    bothLead: "Download for free on Android or iOS."
+  };
+
   translations.en.wordSolitairePage = {
     title: "Word Solitaire",
-    eyebrow: "Game concept",
+    eyebrow: "Available now",
     tagline: "Find the meaning. Connect the cards.",
-    intro: "A word solitaire concept where you find links between words, reveal hidden cards and bring related cards together. Explore the idea and help us decide whether to make it.",
-    audience: "Designed in Armenian for an Armenian-speaking audience.",
-    videoTitle: "See the idea in action",
-    videoLead: "Watch the Armenian preview to explore the proposed gameplay.",
-    mechanicsTitle: "How the game would work",
+    intro: "Find words that go together, uncover hidden cards and complete each category before you run out of moves. Play entirely in Armenian.",
+    audience: "The game is entirely in Armenian.",
+    videoTitle: "Watch a round",
+    videoLead: "See how one card can reveal a whole new group of words.",
+    mechanicsTitle: "How to play",
     mechanicsLead: "Follow the meaning of the words and make each move count.",
     step1Title: "Find connections",
     step1Text: "Look for words that share a meaning or belong to the same category, then bring their cards together.",
@@ -1549,24 +1565,39 @@
     step2Text: "Uncover hidden cards to discover more words and new connections.",
     step3Title: "Complete the categories",
     step3Text: "Group the related cards and complete the categories before you run out of moves.",
-    galleryTitle: "Explore the concept",
+    galleryTitle: "Game screenshots",
     galleryLead: "Take a closer look at the Armenian words, cards and categories.",
-    feedbackEyebrow: "Help shape the decision",
     backToGames: "Back to our games",
-    closingTitle: "Would you like to play?",
-    closingText: "This is a game concept, not a released game. Your feedback will help us decide whether to develop it.",
+    closingTitle: "Ready for a round?",
+    closingText: "Find the connections and see how many categories you can complete.",
     returnToVote: "Share your opinion"
+  };
+
+  translations.hy.solitaireRelease = {
+    playTitle: "Արդեն հասանելի է Google Play-ում։",
+    playLead: "Ներբեռնիր և խաղա անվճար։",
+    playButton: "Ներբեռնել Google Play-ից",
+    iosSoon: "Շուտով՝ App Store-ում",
+    notify: "Տեղեկացրո՛ւ ինձ iOS տարբերակի մասին",
+    emailTitle: "Իմացիր, երբ խաղը հասանելի լինի iOS-ում։",
+    consent: "Համաձայն եմ էլեկտրոնային նամակ ստանալ խաղի iOS տարբերակի թողարկման մասին։",
+    emailSuccess: "Հասցեդ պահպանվել է։ Երբ խաղը հասանելի լինի iOS-ում, քեզ նամակ կուղարկենք։",
+    pause: "Դադարեցնել սահիկների հերթափոխը",
+    resume: "Շարունակել սահիկների հերթափոխը",
+    download: "Ներբեռնել խաղը",
+    bothTitle: "Արդեն հասանելի է",
+    bothLead: "Անվճար ներբեռնիր Android կամ iOS սարքում։"
   };
 
   translations.hy.wordSolitairePage = {
     title: "Բառային պասյանս",
-    eyebrow: "Խաղի գաղափար",
+    eyebrow: "Արդեն հասանելի է",
     tagline: "Գտիր իմաստային կապերը։ Միավորիր քարտերը։",
-    intro: "Բառային պասյանսի գաղափար, որտեղ գտնում ես բառերի իմաստային կապերը, բացում թաքնված քարտերը և միավորում իրար առնչվող քարտերը։ Ծանոթացիր գաղափարին և օգնիր մեզ որոշել՝ արժե՞ այն կյանքի կոչել։",
-    audience: "Հայերեն խաղի գաղափար՝ հայախոսների համար։",
-    videoTitle: "Տես՝ ինչպես է աշխատում գաղափարը",
-    videoLead: "Դիտիր հայերեն նախադիտումը և ծանոթացիր առաջարկվող խաղի ընթացքին։",
-    mechanicsTitle: "Ինչպես խաղալ",
+    intro: "Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։",
+    audience: "Խաղն ամբողջությամբ հայերեն է։",
+    videoTitle: "Դիտիր խաղի ընթացքը",
+    videoLead: "Տես՝ ինչպես է մեկ քարտ բացելով հնարավոր գտնել բառերի մի ամբողջ խումբ։",
+    mechanicsTitle: "Ինչպե՞ս խաղալ",
     mechanicsLead: "Առաջնորդվիր բառերի իմաստով և մտածիր յուրաքանչյուր քայլի մասին։",
     step1Title: "Գտիր կապերը",
     step1Text: "Փնտրիր իմաստով կապված կամ նույն թեմատիկ խմբին պատկանող բառերը և միավորիր դրանց քարտերը։",
@@ -1574,24 +1605,39 @@
     step2Text: "Բացիր թաքնված քարտերը՝ նոր բառեր ու իմաստային կապեր գտնելու համար։",
     step3Title: "Լրացրու թեմատիկ խմբերը",
     step3Text: "Միավորիր իրար առնչվող քարտերը և լրացրու խմբերը՝ մինչև քայլերդ սպառվեն։",
-    galleryTitle: "Ծանոթացիր գաղափարին",
+    galleryTitle: "Կադրեր խաղից",
     galleryLead: "Մոտիկից դիտիր հայերեն բառերը, քարտերն ու թեմատիկ խմբերը։",
-    feedbackEyebrow: "Օգնիր մեզ որոշել",
     backToGames: "Վերադառնալ մեր խաղերին",
-    closingTitle: "Կցանկանայի՞ր խաղալ",
-    closingText: "Սա դեռ խաղի գաղափար է․ խաղը թողարկված չէ։ Քո կարծիքը կօգնի մեզ որոշել՝ արժե՞ սկսել դրա մշակումը։",
+    closingTitle: "Պատրա՞ստ ես խաղալու։",
+    closingText: "Գտիր բառերի միջև կապերն ու փորձիր լրացնել բոլոր խմբերը։",
     returnToVote: "Հայտնիր կարծիքդ"
+  };
+
+  translations.ru.solitaireRelease = {
+    playTitle: "Уже в Google Play",
+    playLead: "Скачай и играй бесплатно.",
+    playButton: "Скачать в Google Play",
+    iosSoon: "App Store · Скоро",
+    notify: "Сообщить о выходе на iOS",
+    emailTitle: "Оставь почту, чтобы узнать о выходе пасьянса на iOS.",
+    consent: "Я согласен получить письмо о выходе пасьянса на iOS.",
+    emailSuccess: "Адрес сохранён! Мы напишем тебе, когда пасьянс выйдет на iOS.",
+    pause: "Приостановить показ слайдов",
+    resume: "Продолжить показ слайдов",
+    download: "Скачать игру",
+    bothTitle: "Уже доступно",
+    bothLead: "Скачай бесплатно на Android или iOS."
   };
 
   translations.ru.wordSolitairePage = {
     title: "Словесный пасьянс",
-    eyebrow: "Концепция игры",
+    eyebrow: "Уже доступно",
     tagline: "Находи смысловые связи. Объединяй карты.",
-    intro: "Идея словесного пасьянса, в котором ты находишь связи между словами, открываешь скрытые карты и объединяешь их по смыслу. Познакомься с концепцией и помоги нам решить, стоит ли создавать такую игру.",
-    audience: "Игра задумана на армянском языке для армяноязычной аудитории.",
-    videoTitle: "Посмотри, как устроена идея",
-    videoLead: "Посмотри превью на армянском, чтобы познакомиться с предлагаемой механикой.",
-    mechanicsTitle: "Как будет устроена игра",
+    intro: "Находи слова, связанные по смыслу, открывай скрытые карты и собирай категории, пока не закончились ходы. Игра полностью на армянском языке.",
+    audience: "Игра полностью на армянском языке.",
+    videoTitle: "Посмотри партию",
+    videoLead: "Посмотри, как одна открытая карта помогает собрать целую группу слов.",
+    mechanicsTitle: "Как играть",
     mechanicsLead: "Ищи связи между словами и продумывай каждый ход.",
     step1Title: "Находи связи",
     step1Text: "Ищи слова, связанные по смыслу или принадлежащие одной категории, и объединяй их карты.",
@@ -1599,12 +1645,11 @@
     step2Text: "Открывай скрытые карты, чтобы находить новые слова и смысловые связи.",
     step3Title: "Собирай категории",
     step3Text: "Объединяй связанные карты и завершай категории, пока не закончились ходы.",
-    galleryTitle: "Рассмотри концепцию",
+    galleryTitle: "Скриншоты игры",
     galleryLead: "Познакомься ближе с армянскими словами, картами и категориями.",
-    feedbackEyebrow: "Помоги нам решить",
     backToGames: "К нашим играм",
-    closingTitle: "Хотелось бы сыграть?",
-    closingText: "Пока это концепция: игра ещё не вышла. Твоё мнение поможет нам решить, стоит ли начинать разработку.",
+    closingTitle: "Готов к новой партии?",
+    closingText: "Найди связи между словами и попробуй собрать все категории.",
     returnToVote: "Поделиться мнением"
   };
 
@@ -1613,16 +1658,16 @@
   translations.ru.common.comingSoon = translations.ru.index.comingSoon;
 
   translations.en.meta["word-solitaire"] = {
-    title: "Word Solitaire — Game Concept | ApriTouch",
-    description: "Explore an Armenian word solitaire concept: connect words, reveal hidden cards and complete categories in limited moves. Share your opinion."
+    title: "Word Solitaire | ApriTouch",
+    description: "Find words that go together, uncover hidden cards and complete each category before you run out of moves. Play entirely in Armenian."
   };
   translations.hy.meta["word-solitaire"] = {
-    title: "Բառային պասյանս — խաղի գաղափար | ApriTouch",
-    description: "Ծանոթացիր հայերեն բառային պասյանսի գաղափարին․ գտիր բառերի կապերը, բացիր քարտերը և լրացրու խմբերը՝ սահմանափակ քայլերով։ Հայտնիր կարծիքդ։"
+    title: "Բառային պասյանս | ApriTouch",
+    description: "Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։"
   };
   translations.ru.meta["word-solitaire"] = {
-    title: "Словесный пасьянс — концепция игры | ApriTouch",
-    description: "Познакомься с идеей армянского словесного пасьянса: связывай слова, открывай карты и собирай категории за ограниченное число ходов. Поделись мнением."
+    title: "Словесный пасьянс | ApriTouch",
+    description: "Находи слова, связанные по смыслу, открывай скрытые карты и собирай категории, пока не закончились ходы. Игра полностью на армянском языке."
   };
 
   function detectLanguage() {

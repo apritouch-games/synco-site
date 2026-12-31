@@ -58,26 +58,29 @@
     const classes = className ? ` ${className}` : "";
     const links = [];
 
+    const solitaire = game.id === "word-solitaire";
+    const playAttribute = solitaire ? " data-solitaire-play" : "";
     if (game.googlePlayUrl && game.googlePlayUrl !== "#") {
-      links.push(`<a class="btn btn-store${classes}" href="${escapeHtml(localizeStoreUrl(game.googlePlayUrl))}">${escapeHtml(translate("common.googlePlay"))}</a>`);
+      links.push(`<a class="btn btn-store${classes}"${playAttribute} href="${escapeHtml(localizeStoreUrl(game.googlePlayUrl))}">${escapeHtml(translate(solitaire ? "solitaireRelease.playButton" : "common.googlePlay"))}</a>`);
     }
 
-if (game.appStoreUrl && game.appStoreUrl !== "#") {
-  links.push(`
-    <a
-      class="btn btn-store${classes}"
-      href="${resolveUrl(game.appStoreUrl)}"
-      onclick="gtag('event', 'app_store_click', {
-        game_name: '${escapeHtml(game.id)}',
-        store: 'app_store',
-        transport_type: 'beacon'
-      });"
-    >
-      ${escapeHtml(translate("common.appStore"))}
-    </a>
-  `);
-}
-
+    if (game.appStoreUrl && game.appStoreUrl !== "#") {
+      links.push(`
+        <a
+          class="btn btn-store${classes}"
+          href="${resolveUrl(game.appStoreUrl)}"
+          onclick="gtag('event', 'app_store_click', {
+            game_name: '${escapeHtml(game.id)}',
+            store: 'app_store',
+            transport_type: 'beacon'
+          });"
+        >
+          ${escapeHtml(translate("common.appStore"))}
+        </a>
+      `);
+    } else if (solitaire) {
+      links.push(`<button type="button" class="btn store-pending" disabled>${escapeHtml(translate("solitaireRelease.iosSoon"))}</button>`);
+    }
     return links.join("");
   }
 
@@ -145,12 +148,37 @@ if (game.appStoreUrl && game.appStoreUrl !== "#") {
     });
   }
 
+  function renderSolitaireRelease() {
+    const game = games.find(item => item.id === "word-solitaire");
+    if (!game) return;
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const released = Boolean(game.appStoreUrl && game.appStoreUrl !== "#");
+    document.querySelectorAll("[data-solitaire-release]").forEach(root => {
+      root.dataset.platform = ios ? "ios" : /Android/i.test(navigator.userAgent) ? "android" : "desktop";
+      const play = root.querySelector("[data-solitaire-play]");
+      play.href = localizeStoreUrl(game.googlePlayUrl);
+      const apple = root.querySelector("[data-solitaire-apple]");
+      const notify = root.querySelector("[data-ios-notify]");
+      if (released) {
+        apple.href = game.appStoreUrl;
+        apple.hidden = false;
+        notify.hidden = true;
+        root.querySelector("[data-ios-signup]").hidden = true;
+        root.querySelectorAll("[data-both-stores]").forEach(label => {
+          label.textContent = translate("solitaireRelease." + label.dataset.bothStores);
+        });
+      }
+    });
+  }
+
   function renderGames() {
     renderGameCards();
     renderGameLists();
     renderDownloadLinks();
     renderGameDetails();
     renderFooterLinks();
+    renderSolitaireRelease();
   }
 
   function setupNavigation() {

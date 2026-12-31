@@ -116,28 +116,28 @@ const games = [
     name: "Բառային պասյանս",
     logo: "images/games/word-solitaire/promo/banner.webp",
     icon: "images/games/word-solitaire/promo/promo_03.webp",
-    googlePlayUrl: "",
+    googlePlayUrl: "https://play.google.com/store/apps/details?id=com.apritouch.wordsolitaire",
     appStoreUrl: "",
     pageUrl: "games/word-solitaire.html",
-    status: "comingSoon",
+    status: "available",
     i18n: {
       en: {
         name: "Word Solitaire",
         tagline: "Find connections. Reveal cards. Complete categories.",
-        description: "An Armenian word solitaire concept: connect related words, reveal hidden cards and complete categories within a limited number of moves.",
-        pageDescription: "Explore our Armenian word solitaire concept and tell us whether you would like to play it."
+        description: "Find words that go together, uncover hidden cards and complete each category before you run out of moves. Play entirely in Armenian.",
+        pageDescription: "Find words that go together, uncover hidden cards and complete each category before you run out of moves. Play entirely in Armenian."
       },
       hy: {
         name: "Բառային պասյանս",
         tagline: "Գտիր կապերը։ Բացիր քարտերը։ Լրացրու խմբերը։",
-        description: "Հայերեն բառային պասյանսի գաղափար․ գտիր բառերի իմաստային կապերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը՝ սահմանափակ քայլերով։",
-        pageDescription: "Ծանոթացիր հայերեն բառային պասյանսի գաղափարին և ասա՝ կցանկանայի՞ր խաղալ այն։"
+        description: "Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։",
+        pageDescription: "Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։"
       },
       ru: {
         name: "Словесный пасьянс",
         tagline: "Находи связи. Открывай карты. Собирай категории.",
-        description: "Концепция словесного пасьянса на армянском: объединяй слова по смыслу, открывай скрытые карты и собирай категории за ограниченное число ходов.",
-        pageDescription: "Познакомься с концепцией армянского словесного пасьянса и расскажи, хотелось бы тебе в него сыграть."
+        description: "Находи слова, связанные по смыслу, открывай скрытые карты и собирай категории, пока не закончились ходы. Игра полностью на армянском языке.",
+        pageDescription: "Находи слова, связанные по смыслу, открывай скрытые карты и собирай категории, пока не закончились ходы. Игра полностью на армянском языке."
       }
     }
   },

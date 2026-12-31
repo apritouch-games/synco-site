@@ -1,0 +1,93 @@
+/* Keep the catalog stationary while the two panels crossfade. */
+.release-slider { margin: 20px auto 0; }
+.release-slides { display: grid; }
+.release-slides > section { grid-area: 1 / 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); transition: opacity .28s ease; }
+.release-slides > [inert] { opacity: 0; visibility: hidden; pointer-events: none; }
+.release-slides .ws-promo-container { min-width: 0; }
+.release-slides .ws-promo { display: flex; flex-direction: column; height: 100%; }
+.release-slides .ws-promo__art { flex: 1 0 auto; background-color: #0079a8; }
+.release-switch {
+  display: flex;
+  align-items: stretch;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin: 0 auto 8px;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 26px;
+  border: 1px solid #ded9f5;
+  background: white;
+}
+.release-switch button {
+  border: none;
+  border-radius: 24px;
+  padding: 9px 18px;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  color: #383656;
+  cursor: pointer;
+}
+.release-switch button:not([aria-pressed="true"]):hover { background: #f0ecff; }
+.release-switch [aria-pressed="true"] { background: #7046e6; color: white; }
+.release-switch [data-rotation] { padding: 0; flex: 0 0 40px; min-height: 40px; color: #6142bb; background: #f5f2ff; }
+.release-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 0; }
+.release-actions .ws-button {
+  text-align: center;
+  flex: 1 1 190px;
+  padding: 10px 14px;
+  background: #004963d9;
+  border-color: #c5f5ffb8;
+  color: #fff;
+  box-shadow: 0 4px 10px #00365a42;
+}
+.release-actions [data-ios-notify] { flex-direction: column; gap: 2px; }
+.release-actions [data-ios-notify] span { font-size: 12px; font-weight: 550; }
+.release-actions .ws-button:hover { transform: translateY(-2px); }
+[data-platform]:not([data-platform="ios"]) .release-actions [data-solitaire-play],
+[data-platform="ios"] .release-actions :is([data-ios-notify], [data-solitaire-apple]) {
+  order: -1;
+  color: #202445;
+  background: linear-gradient(#ffe95f, #ffc21a);
+  border-color: #fff194;
+  box-shadow: 0 3px 0 #ce8e00, 0 6px 12px #00365a42;
+}
+[data-platform="android"] .release-actions [data-solitaire-play] { flex-basis: 100%; }
+.release-details { display: inline-block; margin-top: 17px; color: white; text-decoration: underline; text-underline-offset: 4px; font-weight: 700; }
+.release-details:hover { color: #fff4ad; }
+.btn.store-pending, .btn.store-pending:hover { color: #565f71; background: #eef0f5; box-shadow: none; cursor: default; transform: none; }
+[data-ios-signup] { margin-top: 18px; }
+[data-ios-signup][hidden], .release-actions [hidden], .ow-preview [hidden] { display: none; }
+.release-slider .ow-preview { margin: 0 auto; background: linear-gradient(120deg, #002c32, #006064); box-shadow: 0 18px 52px #08525529; }
+.ow-preview .ow-art { padding: 0; }
+.ow-shots { display: flex; justify-content: center; padding: 4% 0 0; gap: 4%; }
+.ow-preview .ow-shots img { width: 27%; min-width: 0; border-radius: 12px; box-shadow: 0 10px 24px #001f2777; }
+.ow-copy .ws-game-status { position: static; }
+.ow-copy h3 { margin: 22px 0 14px; color: #fff; font-size: clamp(17px, 1.45vw, 22px); }
+.ow-copy .ws-game-or { color: #d9f9f7; margin: 18px 0 0; }
+.ow-copy .ws-game-or + h3 { margin-top: 12px; }
+.ow-copy .release-details { margin-top: 0; }
+.ow-copy p[data-ws-confirmation] { margin: 14px 0 0; }
+.ow-copy .ws-signup p { margin: 8px 0 0; }
+.ow-copy .ws-signup__error { color: #8d2530; }
+@media (min-width: 761px) and (max-width: 980px) {
+  .ow-copy .ws-signup__row { flex-wrap: wrap; }
+  .ow-copy .ws-signup__row input { flex: 1; }
+  .ow-copy .ws-button--subscribe { width: 100%; }
+}
+@media (max-width: 760px) {
+  .release-switch button { font-size: 12px; padding: 8px 10px; }
+  .release-slider .ow-preview { align-content: start; }
+  .release-slider .ow-copy .ws-game-status { float: right; margin: 12px 0 6px 8px; }
+  .ow-shots { display: none; }
+  .release-slider .ow-copy { padding: 22px; }
+  .release-actions .ws-button { flex-basis: 100%; }
+  .release-slider .ws-signup__row input, [data-ios-signup] input[type=email] { font-size: 16px; }
+  .release-slider .ws-promo__art { background-image: linear-gradient(transparent 32%, #006e98 65%), url('../images/games/word-solitaire/promo/banner.webp'); }
+  .release-slider .ws-promo__copy { display: flex; flex-direction: column; justify-content: center; min-height: 300px; }
+  .release-slider .ws-promo__subtitle { margin-bottom: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .release-slides > section { transition: none; }
+}

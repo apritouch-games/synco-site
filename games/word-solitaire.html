@@ -10,12 +10,12 @@
     gtag('js', new Date());
     gtag('config', 'G-02DYJ7JGNP');
   </script>
-  <title>Բառային պասյանս — խաղի գաղափար | ApriTouch</title>
-  <meta name="description" content="Ծանոթացիր հայերեն բառային պասյանսի գաղափարին․ գտիր բառերի կապերը, բացիր քարտերը և լրացրու խմբերը՝ սահմանափակ քայլերով։ Հայտնիր կարծիքդ։">
+  <title>Բառային պասյանս | ApriTouch</title>
+  <meta name="description" content="Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ApriTouch">
-  <meta property="og:title" content="Բառային պասյանս — խաղի գաղափար | ApriTouch">
-  <meta property="og:description" content="Ուզո՞ւմ ես, որ այս խաղը թողարկվի։ Քո կարծիքը կօգնի մեզ որոշել։">
+  <meta property="og:title" content="Բառային պասյանս | ApriTouch">
+  <meta property="og:description" content="Գտիր իմաստով կապված բառերը, բացիր թաքնված քարտերը և լրացրու թեմատիկ խմբերը, քանի դեռ քայլեր ունես։ Խաղն ամբողջությամբ հայերեն է։">
   <meta property="og:image" content="https://apritouch.com/images/games/word-solitaire/promo/banner.webp">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="720">
@@ -29,11 +29,12 @@
   <link rel="stylesheet" href="../css/main.css?v=20261022-footer1">
   <link rel="stylesheet" href="../css/word-solitaire-promo.css?v=20261201-signup1">
   <link rel="stylesheet" href="../css/word-solitaire-page.css?v=20261201-page1">
+  <link rel="stylesheet" href="../css/releases.css?v=wsAndroid1">
   <script src="../js/site-config.js?v=20261201-signup1" defer></script>
-  <script src="../js/i18n.js?v=20261201-signup1" defer></script>
-  <script src="../js/games-data.js?v=20261201-page1" defer></script>
-  <script src="../js/app.js?v=20261022-footer1" defer></script>
-  <script src="../js/word-solitaire-promo.js?v=20261201-signup1" defer></script>
+  <script src="../js/i18n.js?v=wsAndroid1" defer></script>
+  <script src="../js/games-data.js?v=wsAndroid1" defer></script>
+  <script src="../js/app.js?v=wsAndroid1" defer></script>
+  <script src="../js/word-solitaire-promo.js?v=wsAndroid1" defer></script>
 </head>
 <body data-base="../" data-page="word-solitaire" data-canonical-path="/games/word-solitaire.html">
   <div class="page" id="top">
@@ -60,54 +61,53 @@
         </nav>
       </div>
     </header>
-    <main class="ws-game-page" id="word-solitaire-promo" data-ws-surface="game_page">
+    <main class="ws-game-page" id="word-solitaire-promo" data-solitaire-release data-ws-surface="game_page">
       <div class="container ws-game-opening">
         <a class="ws-game-back" href="../#games" data-keep-lang><span aria-hidden="true">←</span> <span data-i18n="wordSolitairePage.backToGames">Back to our games</span></a>
         <section class="ws-game-hero" aria-labelledby="ws-game-title">
           <div class="ws-game-hero__art" aria-hidden="true"><img src="../images/games/word-solitaire/promo/banner.webp" alt="" width="1920" height="720" fetchpriority="high"></div>
           <div class="ws-game-hero__copy">
-            <span class="ws-game-status" data-i18n="wordSolitairePage.eyebrow">Game concept</span>
+            <span class="ws-game-status" data-i18n="wordSolitairePage.eyebrow">Available now</span>
             <h1 id="ws-game-title" data-game-title="word-solitaire">Բառային պասյանս</h1>
             <p class="ws-game-tagline" data-i18n="wordSolitairePage.tagline">Find the meaning. Connect the cards.</p>
-            <div class="ws-game-feedback" id="word-solitaire-feedback" aria-labelledby="ws-promo-question">
-              <h2 id="ws-promo-question" data-i18n="wordSolitaire.question">Would you like us to release this game?</h2>
-              <p data-i18n="wordSolitaire.subtitle">Your feedback will help us decide.</p>
-              <div class="ws-game-votes">
-                <button class="ws-button ws-button--interest" type="button" data-ws-interest aria-describedby="ws-interest-confirmation"><span aria-hidden="true">♡</span><span data-ws-interest-label data-i18n="wordSolitaire.interest">I'm interested</span></button>
-                <button class="ws-button ws-button--decline" type="button" data-ws-not-interested aria-describedby="ws-interest-confirmation"><span data-ws-not-interested-label data-i18n="wordSolitaire.notInterested">Not interested</span></button>
+            <div class="ws-game-feedback" id="word-solitaire-feedback">
+              <h2 data-both-stores="bothTitle" data-i18n="solitaireRelease.playTitle">Now on Google Play</h2>
+              <div class="release-actions">
+                <a class="ws-button" data-solitaire-play data-i18n="solitaireRelease.playButton">Get it on Google Play</a>
+                <a class="ws-button" data-solitaire-apple hidden>App Store</a>
+                <button class="ws-button" type="button" data-ios-notify aria-controls="ios-signup" aria-expanded="false">
+                  <span data-i18n="solitaireRelease.iosSoon">App Store · Coming soon</span>
+                  <strong data-i18n="solitaireRelease.notify">Notify me about iOS</strong>
+                </button>
               </div>
-              <p class="ws-game-thanks" id="ws-interest-confirmation" data-ws-confirmation role="status" hidden data-i18n="wordSolitaire.thanks">Thank you! Your opinion matters to us.</p>
             </div>
           </div>
         </section>
-        <div class="ws-game-or"><span data-i18n="wordSolitaire.or">or</span></div>
-        <section class="ws-game-signup" aria-labelledby="ws-game-email-title">
+        <section class="ws-game-signup" id="ios-signup" data-ios-signup hidden aria-labelledby="ws-game-email-title">
           <div class="ws-game-signup__intro">
-            <h2 id="ws-game-email-title" data-i18n="wordSolitaire.emailTitle">Want to hear when the game is released?</h2>
-            <p data-i18n="wordSolitairePage.audience">Designed in Armenian for an Armenian-speaking audience.</p>
+            <h2 id="ws-game-email-title" data-i18n="solitaireRelease.emailTitle"></h2>
           </div>
-          <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game is released?" data-i18n-attr="aria-label:wordSolitaire.emailTitle" aria-describedby="ws-signup-notice">
-                    <label class="ws-visually-hidden" for="word-solitaire-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
-                    <div class="ws-signup__row">
-                      <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
-                      <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error ws-signup-notice" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
-                      <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
-                    </div>
-                    <p class="ws-signup__error" id="ws-email-error" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
-                    <label class="ws-signup__consent"><input id="word-solitaire-consent" type="checkbox" required aria-describedby="ws-consent-error"><span data-i18n="wordSolitaire.consent">I agree to receive an email notification when this game is released.</span></label>
-                    <p class="ws-signup__error" id="ws-consent-error" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
-                    <p class="ws-signup__notice" id="ws-signup-notice" data-i18n="wordSolitaire.emailNotice">We'll email you when the game is released.</p>
-                    <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="wordSolitaire.emailSuccess">Saved! We'll email you when the game is released.</p>
-                  </form>
+          <form class="ws-signup" data-ws-form novalidate aria-label="Want to hear when the game launches on iOS?" data-i18n-attr="aria-label:solitaireRelease.emailTitle">
+            <label class="ws-visually-hidden" for="word-solitaire-email" data-i18n="wordSolitaire.emailLabel">Email address</label>
+            <div class="ws-signup__row">
+              <svg class="ws-signup__mail" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+              <input id="word-solitaire-email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="Email address" required aria-describedby="ws-email-error" data-i18n-attr="placeholder:wordSolitaire.emailPlaceholder">
+              <button class="ws-button ws-button--subscribe" type="submit" disabled data-i18n="wordSolitaire.subscribe">Notify me</button>
+            </div>
+            <p class="ws-signup__error" id="ws-email-error" data-ws-email-error role="status" hidden data-i18n="wordSolitaire.invalidEmail">Enter a valid email address.</p>
+            <label class="ws-signup__consent"><input id="word-solitaire-consent" type="checkbox" required aria-describedby="ws-consent-error"><span data-i18n="solitaireRelease.consent">I agree to receive an email notification when this game launches on iOS.</span></label>
+            <p class="ws-signup__error" id="ws-consent-error" data-ws-consent-error role="status" hidden data-i18n="wordSolitaire.consentRequired">Please agree to receive a release notification.</p>
+            <p class="ws-signup__status" data-ws-signup-status role="status" aria-live="polite" aria-atomic="true" hidden data-i18n="solitaireRelease.emailSuccess">Saved! We'll email you when the game launches on iOS.</p>
+          </form>
         </section>
       </div>
 
       <section class="ws-game-section" aria-labelledby="ws-game-video-title">
         <div class="container">
           <div class="ws-game-section__heading">
-            <span class="eyebrow" data-i18n="wordSolitairePage.eyebrow">Game concept</span>
-            <h2 id="ws-game-video-title" data-i18n="wordSolitairePage.videoTitle">See the idea in action</h2>
-            <p data-i18n="wordSolitairePage.videoLead">Watch the Armenian preview to explore the proposed gameplay.</p>
+            <span class="eyebrow" data-i18n="wordSolitairePage.eyebrow">Available now</span>
+            <h2 id="ws-game-video-title" data-i18n="wordSolitairePage.videoTitle">Watch a round</h2>
+            <p data-i18n="wordSolitairePage.videoLead">Watch a round in Armenian.</p>
           </div>
           <div class="ws-game-showcase">
             <div class="ws-game-video">
@@ -120,14 +120,14 @@
               <p class="ws-game-video__error" data-ws-inline-video-error role="status" hidden data-i18n="wordSolitaire.videoError">The video could not be loaded. Please try again later.</p>
             </div>
             <div class="ws-game-mechanics">
-              <h2 data-i18n="wordSolitairePage.mechanicsTitle">How the game would work</h2>
+              <h2 data-i18n="wordSolitairePage.mechanicsTitle">How to play</h2>
               <p class="ws-game-intro" data-i18n="wordSolitairePage.intro">Connect words, reveal hidden cards and complete categories in limited moves.</p>
               <div class="ws-game-steps">
                 <article class="ws-game-step"><span aria-hidden="true">01</span><div><h3 data-i18n="wordSolitairePage.step1Title"></h3><p data-i18n="wordSolitairePage.step1Text"></p></div></article>
                 <article class="ws-game-step"><span aria-hidden="true">02</span><div><h3 data-i18n="wordSolitairePage.step2Title"></h3><p data-i18n="wordSolitairePage.step2Text"></p></div></article>
                 <article class="ws-game-step"><span aria-hidden="true">03</span><div><h3 data-i18n="wordSolitairePage.step3Title"></h3><p data-i18n="wordSolitairePage.step3Text"></p></div></article>
               </div>
-              <a class="ws-game-text-link" href="#word-solitaire-feedback" data-i18n="wordSolitairePage.returnToVote">Share your opinion</a>
+              <a class="ws-game-text-link" href="#word-solitaire-feedback" data-i18n="solitaireRelease.download">Get the game</a>
             </div>
           </div>
         </div>
@@ -136,7 +136,7 @@
       <section class="ws-game-section ws-game-gallery" aria-labelledby="ws-game-gallery-title">
         <div class="container">
           <div class="ws-gallery__heading ws-game-section__heading">
-            <div><h2 id="ws-game-gallery-title" data-i18n="wordSolitairePage.galleryTitle">Explore the concept</h2><p data-i18n="wordSolitairePage.galleryLead">Take a closer look at the Armenian words, cards and categories.</p></div>
+            <div><h2 id="ws-game-gallery-title" data-i18n="wordSolitairePage.galleryTitle">Game screenshots</h2><p data-i18n="wordSolitairePage.galleryLead">Take a closer look at the Armenian words, cards and categories.</p></div>
             <div class="ws-gallery__arrows">
               <button type="button" data-ws-gallery-prev aria-controls="ws-gallery-track" aria-label="Previous image" data-i18n-attr="aria-label:wordSolitaire.galleryPrevious"><span aria-hidden="true">←</span></button>
               <button type="button" data-ws-gallery-next aria-controls="ws-gallery-track" aria-label="Next image" data-i18n-attr="aria-label:wordSolitaire.galleryNext"><span aria-hidden="true">→</span></button>
@@ -189,8 +189,8 @@
       <section class="ws-game-section">
         <div class="container ws-game-closing">
           <h2 data-i18n="wordSolitairePage.closingTitle">Would you like to play?</h2>
-          <p data-i18n="wordSolitairePage.closingText">This is a game concept. Your feedback will help us decide whether to develop it.</p>
-          <a class="btn" href="#word-solitaire-feedback" data-i18n="wordSolitairePage.returnToVote">Share your opinion</a>
+          <p data-i18n="wordSolitairePage.closingText">Find the connections and complete the categories.</p>
+          <a class="btn" href="#word-solitaire-feedback" data-i18n="solitaireRelease.download">Get the game</a>
         </div>
       </section>
     </main>
